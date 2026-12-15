@@ -42,15 +42,15 @@
       "label": "내구성·AS"
     }
   ],
-  "harvestedAt": "2026-12-15T03:41:34.557Z",
-  "durationMs": 796,
+  "harvestedAt": "2026-12-15T04:10:15.619Z",
+  "durationMs": 12977,
   "counts": {
-    "videos": 2,
-    "textDocs": 23,
-    "totalMentions": 32,
+    "videos": 3,
+    "textDocs": 17,
+    "totalMentions": 50,
     "byChannel": {
-      "naver": 24,
-      "youtube": 8,
+      "naver": 25,
+      "youtube": 16,
       "hn": 20,
       "lemmy": 7,
       "discourse": 6
@@ -60,91 +60,92 @@
     {
       "key": "image",
       "label": "화질",
-      "videoScore": 68,
-      "textScore": 69,
-      "delta": -1,
-      "videoN": 1,
-      "textN": 11
+      "videoScore": 87,
+      "textScore": 76,
+      "delta": 11,
+      "videoN": 11,
+      "textN": 9
     },
     {
       "key": "af",
       "label": "AF·반응속도",
-      "videoScore": 52,
-      "textScore": 63,
-      "delta": -11,
-      "videoN": 1,
-      "textN": 1
+      "videoScore": 59,
+      "textScore": 79,
+      "delta": -20,
+      "videoN": 6,
+      "textN": 0
     },
     {
       "key": "portability",
       "label": "휴대성",
-      "videoScore": 71,
-      "textScore": 93,
-      "delta": -22,
-      "videoN": 1,
-      "textN": 11
+      "videoScore": 88,
+      "textScore": 89,
+      "delta": -1,
+      "videoN": 3,
+      "textN": 9
     },
     {
       "key": "battery",
       "label": "배터리",
-      "videoScore": 62,
-      "textScore": 76,
-      "delta": -14,
-      "videoN": 0,
+      "videoScore": 74,
+      "textScore": 79,
+      "delta": -5,
+      "videoN": 1,
       "textN": 0
     },
     {
       "key": "handling",
       "label": "조작성",
-      "videoScore": 31,
-      "textScore": 82,
-      "delta": -51,
-      "videoN": 4,
+      "videoScore": 71,
+      "textScore": 81,
+      "delta": -10,
+      "videoN": 9,
       "textN": 1
     },
     {
       "key": "durability",
       "label": "내구성·AS",
-      "videoScore": 62,
-      "textScore": 80,
-      "delta": -18,
+      "videoScore": 82,
+      "textScore": 74,
+      "delta": 8,
       "videoN": 0,
       "textN": 1
     }
   ],
-  "videoComposite": 45,
-  "textComposite": 80,
-  "compositeGapScore": 21,
+  "videoComposite": 76,
+  "textComposite": 82,
+  "compositeGapScore": 8,
   "maxGapAxis": {
-    "key": "handling",
-    "label": "조작성",
-    "videoScore": 31,
-    "textScore": 82,
-    "delta": -51,
-    "videoN": 4,
-    "textN": 1
+    "key": "image",
+    "label": "화질",
+    "videoScore": 87,
+    "textScore": 76,
+    "delta": 11,
+    "videoN": 11,
+    "textN": 9
   },
   "badges": [
-    "SLEEPER_HIT",
+    "VERIFIED_GEM",
     "KR_PENALTY"
   ],
-  "verdict": "실사용 글이 조작성을 영상보다 51pt 더 후하게 평가해요. 영상이 덜 짚은 장점이 5개 축에 걸쳐 있어요 (영상 45 · 글 80).",
+  "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 화질에서 영상 87 · 글 76로 11pt 수준이에요.",
   "regional": {
-    "krScore": 60,
-    "globalScore": 79,
-    "diff": -19,
-    "krN": 17,
-    "globalN": 15,
-    "cause": "국내가 화질을 더 박하게 봐요",
+    "krScore": 68,
+    "globalScore": 80,
+    "diff": -12,
+    "krN": 12,
+    "globalN": 38,
+    "cause": "국내가 조작성을 더 박하게 봐요",
     "krComplaints": [
       "반응 지연",
       "뷰파인더",
       "그립",
-      "잡음"
+      "외관 마감"
     ],
     "globalComplaints": [
-      "먼지 유입",
+      "반응 지연",
       "소음",
+      "먼지 유입",
       "가격 부담"
     ]
   },
@@ -152,18 +153,18 @@
     {
       "channel": "naver",
       "label": "네이버 블로그",
-      "docs": 10,
-      "share": 40,
-      "pos": 8,
+      "docs": 4,
+      "share": 20,
+      "pos": 3,
       "neu": 0,
-      "neg": 2
+      "neg": 1
     },
     {
       "channel": "youtube",
       "label": "YouTube 리뷰",
-      "docs": 2,
-      "share": 8,
-      "pos": 1,
+      "docs": 3,
+      "share": 15,
+      "pos": 2,
       "neu": 0,
       "neg": 1
     },
@@ -171,7 +172,7 @@
       "channel": "hn",
       "label": "Hacker News",
       "docs": 6,
-      "share": 24,
+      "share": 30,
       "pos": 4,
       "neu": 0,
       "neg": 2
@@ -180,7 +181,7 @@
       "channel": "lemmy",
       "label": "Lemmy",
       "docs": 4,
-      "share": 16,
+      "share": 20,
       "pos": 4,
       "neu": 0,
       "neg": 0
@@ -189,7 +190,7 @@
       "channel": "discourse",
       "label": "Discourse 포럼",
       "docs": 3,
-      "share": 12,
+      "share": 15,
       "pos": 3,
       "neu": 0,
       "neg": 0
@@ -223,6 +224,13 @@
       "sec": 506,
       "label": "총평 구간",
       "url": "https://www.youtube.com/watch?v=9yD8H80LKHM&t=506s"
+    },
+    {
+      "videoId": "PtrB4EgvDQA",
+      "channelName": "Kyle Meshna",
+      "sec": 586,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=PtrB4EgvDQA&t=586s"
     },
     {
       "videoId": "VrnHBPgLY-M",
@@ -278,32 +286,47 @@
     },
     {
       "id": "t2",
-      "axis": "image",
-      "axisLabel": "화질",
-      "polarity": 1,
-      "medium": "text",
-      "region": "kr",
+      "axis": "af",
+      "axisLabel": "AF·반응속도",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
       "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용",
-        "색감"
+        "영상 리뷰",
+        "해외"
       ],
-      "text": "국내 블로그 실사용 글 2건에서는 색감을 화질의 장점으로 꼽았다고 했어요.",
-      "mentionCount": 2,
+      "text": "해외 유튜브 리뷰 1편에서는 반응 지연이 분명히 거슬렸다고 했어요.",
+      "mentionCount": 1,
       "sources": [
         {
-          "url": "https://blog.naver.com/mo2se/224065280885",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/growo/224511117387",
-          "label": "blog.naver.com"
+          "url": "https://www.youtube.com/watch?v=P4JVIo_CoY0&t=930s",
+          "label": "YouTube · Christopher Frost"
         }
       ]
     },
     {
       "id": "t3",
+      "axis": "image",
+      "axisLabel": "화질",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외",
+        "렌즈 선예도"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 렌즈 선예도의 선명함을 장점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=P4JVIo_CoY0&t=207s",
+          "label": "YouTube · Christopher Frost"
+        }
+      ]
+    },
+    {
+      "id": "t4",
       "axis": "handling",
       "axisLabel": "조작성",
       "polarity": -1,
@@ -324,7 +347,7 @@
       ]
     },
     {
-      "id": "t4",
+      "id": "t5",
       "axis": "handling",
       "axisLabel": "조작성",
       "polarity": -1,
@@ -346,67 +369,51 @@
       ]
     },
     {
-      "id": "t5",
+      "id": "t6",
       "axis": "image",
       "axisLabel": "화질",
-      "polarity": -1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "고감도 노이즈"
-      ],
-      "text": "국내 블로그 실사용 글 1건에서는 고감도 노이즈의 잡음을 가장 아쉬운 점으로 꼽았다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/swallo_w/224443101461",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t6",
-      "axis": "portability",
-      "axisLabel": "휴대성",
       "polarity": 1,
       "medium": "text",
       "region": "kr",
       "context": [
         "실사용 글",
-        "국내"
+        "국내",
+        "색감"
       ],
-      "text": "국내 블로그 실사용 글 2건에서는 휴대성 부분이 가장 만족스러웠다고 했어요.",
+      "text": "국내 블로그 실사용 글 2건에서는 색감을 화질의 장점으로 꼽았다고 했어요.",
       "mentionCount": 2,
       "sources": [
         {
-          "url": "https://blog.naver.com/dolldolle/224388703683",
+          "url": "https://blog.naver.com/salimtalk60/224511539595",
           "label": "blog.naver.com"
         },
         {
-          "url": "https://blog.naver.com/wonbinphoto/224402559575",
+          "url": "https://blog.naver.com/jjung15pb/224435972893",
           "label": "blog.naver.com"
         }
       ]
     },
     {
       "id": "t7",
-      "axis": "af",
-      "axisLabel": "AF·반응속도",
-      "polarity": -1,
+      "axis": "portability",
+      "axisLabel": "휴대성",
+      "polarity": 1,
       "medium": "text",
-      "region": "kr",
+      "region": "global",
       "context": [
         "실사용 글",
-        "국내"
+        "해외"
       ],
-      "text": "국내 블로그 실사용 글 1건에서는 반응 지연이 분명히 거슬렸다고 했어요.",
-      "mentionCount": 1,
+      "text": "해외 포럼 실사용 글 2건에서는 휴대성에 대한 만족을 분명히 드러냈다고 했어요.",
+      "mentionCount": 2,
       "sources": [
         {
-          "url": "https://blog.naver.com/bom8258/224398991740",
-          "label": "blog.naver.com"
+          "url": "https://news.ycombinator.com/item?id=39144515",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/188866",
+          "label": "rss.ponder.cat"
         }
       ]
     },
@@ -434,15 +441,16 @@
       "id": "t9",
       "axis": "durability",
       "axisLabel": "내구성·AS",
-      "polarity": 1,
+      "polarity": -1,
       "medium": "text",
       "region": "kr",
       "context": [
         "실사용 글",
         "국내",
+        "장기 실사용",
         "외관 마감"
       ],
-      "text": "국내 블로그 실사용 글 1건에서는 외관 마감을 내구성·AS의 장점으로 꼽았다고 했어요.",
+      "text": "국내 블로그 실사용 글 1건에서는 내구성·AS 중에서도 외관 마감 쪽이 기대에 못 미쳤다고 했어요.",
       "mentionCount": 1,
       "sources": [
         {
@@ -453,23 +461,21 @@
     },
     {
       "id": "t10",
-      "axis": "handling",
-      "axisLabel": "조작성",
-      "polarity": 1,
-      "medium": "text",
-      "region": "kr",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
       "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용",
-        "다이얼"
+        "영상 리뷰",
+        "해외"
       ],
-      "text": "국내 블로그 실사용 글 1건에서는 다이얼 쪽의 편안함이 기대 이상이었다고 했어요.",
+      "text": "해외 유튜브 리뷰 1편에서는 배터리에 대한 아쉬움을 분명히 짚었다고 했어요.",
       "mentionCount": 1,
       "sources": [
         {
-          "url": "https://blog.naver.com/junwoojake/223892136511",
-          "label": "blog.naver.com"
+          "url": "https://www.youtube.com/watch?v=P4JVIo_CoY0&t=358s",
+          "label": "YouTube · Christopher Frost"
         }
       ]
     },
@@ -478,27 +484,45 @@
       "axis": "image",
       "axisLabel": "화질",
       "polarity": 1,
-      "medium": "text",
+      "medium": "video",
       "region": "global",
       "context": [
-        "실사용 글",
-        "해외"
+        "영상 리뷰",
+        "해외",
+        "색감"
       ],
-      "text": "해외 전문 포럼 글 2건에서는 화질에 대한 만족을 분명히 드러냈다고 했어요.",
-      "mentionCount": 2,
+      "text": "해외 유튜브 리뷰 1편에서는 화질 중에서도 색감 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 1,
       "sources": [
         {
-          "url": "https://discuss.pixls.us/t/fujifilm-x100vi-support/42256/1",
-          "label": "discuss.pixls.us"
-        },
-        {
-          "url": "https://discuss.pixls.us/t/spectral-film-simulations-from-scratch/48209/810",
-          "label": "discuss.pixls.us"
+          "url": "https://www.youtube.com/watch?v=P4JVIo_CoY0&t=440s",
+          "label": "YouTube · Christopher Frost"
         }
       ]
     },
     {
       "id": "t12",
+      "axis": "handling",
+      "axisLabel": "조작성",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외",
+        "뷰파인더"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 뷰파인더를 조작성의 장점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=P4JVIo_CoY0&t=976s",
+          "label": "YouTube · Christopher Frost"
+        }
+      ]
+    },
+    {
+      "id": "t13",
       "axis": "portability",
       "axisLabel": "휴대성",
       "polarity": 1,
@@ -518,44 +542,22 @@
       ]
     },
     {
-      "id": "t13",
-      "axis": "image",
-      "axisLabel": "화질",
-      "polarity": 1,
-      "medium": "text",
-      "region": "global",
-      "context": [
-        "실사용 글",
-        "해외",
-        "색감"
-      ],
-      "text": "레미 커뮤니티 글 1건에서는 색감 쪽의 선명함이 기대 이상이었다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://rss.ponder.cat/post/188049",
-          "label": "rss.ponder.cat"
-        }
-      ]
-    },
-    {
       "id": "t14",
-      "axis": "image",
-      "axisLabel": "화질",
+      "axis": "af",
+      "axisLabel": "AF·반응속도",
       "polarity": 1,
-      "medium": "text",
+      "medium": "video",
       "region": "global",
       "context": [
-        "실사용 글",
-        "해외",
-        "색감"
+        "영상 리뷰",
+        "해외"
       ],
-      "text": "레미 커뮤니티 글 1건에서는 색감의 풍부한 표현력을 장점으로 꼽았다고 했어요.",
+      "text": "해외 유튜브 리뷰 1편에서는 AF·반응속도만큼은 흠잡을 데가 없었다고 했어요.",
       "mentionCount": 1,
       "sources": [
         {
-          "url": "https://rss.ponder.cat/post/182363",
-          "label": "rss.ponder.cat"
+          "url": "https://www.youtube.com/watch?v=P4JVIo_CoY0&t=514s",
+          "label": "YouTube · Christopher Frost"
         }
       ]
     }
@@ -564,31 +566,31 @@
     {
       "channel": "naver",
       "ok": true,
-      "ms": 2,
-      "docs": 24
+      "ms": 1,
+      "docs": 25
     },
     {
       "channel": "youtube",
       "ok": true,
-      "ms": 795,
-      "docs": 8
+      "ms": 12976,
+      "docs": 16
     },
     {
       "channel": "hn",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "docs": 20
     },
     {
       "channel": "lemmy",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "docs": 7
     },
     {
       "channel": "discourse",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "docs": 6
     }
   ]

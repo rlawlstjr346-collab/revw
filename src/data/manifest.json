@@ -1,60 +1,117 @@
 {
-  "updatedAt": "2026-12-15T03:41:34.557Z",
+  "updatedAt": "2026-12-15T04:11:22.360Z",
   "devices": [
+    {
+      "slug": "dyson-airstrait",
+      "nameKo": "다이슨 에어스트레이트",
+      "nameEn": "Dyson Airstrait",
+      "domain": "general_gear",
+      "harvestedAt": "2026-12-15T04:10:18.882Z",
+      "videos": 6,
+      "textDocs": 9,
+      "totalMentions": 23,
+      "videoComposite": 83,
+      "textComposite": 67,
+      "compositeGapScore": 15,
+      "regionalDiff": -13,
+      "maxGapAxis": {
+        "label": "가격 가치",
+        "videoScore": 90,
+        "textScore": 67,
+        "delta": 23
+      },
+      "badges": [
+        "HYPE_GAP",
+        "KR_PENALTY"
+      ],
+      "verdict": "영상 리뷰는 가격 가치를 90점으로 보지만 실사용 글은 67점에 그쳐, 이 축에서 23pt 과대평가가 가장 커요.",
+      "mini": [
+        {
+          "label": "성능·효과",
+          "video": 72,
+          "text": 71
+        },
+        {
+          "label": "사용 편의",
+          "video": 82,
+          "text": 65
+        },
+        {
+          "label": "소음",
+          "video": 82,
+          "text": 79
+        },
+        {
+          "label": "가격 가치",
+          "video": 90,
+          "text": 67
+        },
+        {
+          "label": "빌드품질",
+          "video": 74,
+          "text": 71
+        },
+        {
+          "label": "내구성·AS",
+          "video": 82,
+          "text": 79
+        }
+      ]
+    },
     {
       "slug": "fujifilm-x100vi",
       "nameKo": "후지필름 X100VI",
       "nameEn": "Fujifilm X100VI",
       "domain": "camera",
-      "harvestedAt": "2026-12-15T03:41:34.557Z",
-      "videos": 2,
-      "textDocs": 23,
-      "totalMentions": 32,
-      "videoComposite": 45,
-      "textComposite": 80,
-      "compositeGapScore": 21,
-      "regionalDiff": -19,
+      "harvestedAt": "2026-12-15T04:10:15.619Z",
+      "videos": 3,
+      "textDocs": 17,
+      "totalMentions": 50,
+      "videoComposite": 76,
+      "textComposite": 82,
+      "compositeGapScore": 8,
+      "regionalDiff": -12,
       "maxGapAxis": {
-        "label": "조작성",
-        "videoScore": 31,
-        "textScore": 82,
-        "delta": -51
+        "label": "화질",
+        "videoScore": 87,
+        "textScore": 76,
+        "delta": 11
       },
       "badges": [
-        "SLEEPER_HIT",
+        "VERIFIED_GEM",
         "KR_PENALTY"
       ],
-      "verdict": "실사용 글이 조작성을 영상보다 51pt 더 후하게 평가해요. 영상이 덜 짚은 장점이 5개 축에 걸쳐 있어요 (영상 45 · 글 80).",
+      "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 화질에서 영상 87 · 글 76로 11pt 수준이에요.",
       "mini": [
         {
           "label": "화질",
-          "video": 68,
-          "text": 69
-        },
-        {
-          "label": "AF·반응속도",
-          "video": 52,
-          "text": 63
-        },
-        {
-          "label": "휴대성",
-          "video": 71,
-          "text": 93
-        },
-        {
-          "label": "배터리",
-          "video": 62,
+          "video": 87,
           "text": 76
         },
         {
+          "label": "AF·반응속도",
+          "video": 59,
+          "text": 79
+        },
+        {
+          "label": "휴대성",
+          "video": 88,
+          "text": 89
+        },
+        {
+          "label": "배터리",
+          "video": 74,
+          "text": 79
+        },
+        {
           "label": "조작성",
-          "video": 31,
-          "text": 82
+          "video": 71,
+          "text": 81
         },
         {
           "label": "내구성·AS",
-          "video": 62,
-          "text": 80
+          "video": 82,
+          "text": 74
         }
       ]
     },
@@ -63,54 +120,52 @@
       "nameKo": "스팀덱 OLED",
       "nameEn": "Steam Deck OLED",
       "domain": "mobile_handheld",
-      "harvestedAt": "2026-12-15T03:41:31.556Z",
-      "videos": 5,
-      "textDocs": 42,
-      "totalMentions": 93,
-      "videoComposite": 64,
-      "textComposite": 53,
-      "compositeGapScore": 15,
-      "regionalDiff": 4,
+      "harvestedAt": "2026-12-15T04:10:00.438Z",
+      "videos": 7,
+      "textDocs": 39,
+      "totalMentions": 79,
+      "videoComposite": 71,
+      "textComposite": 70,
+      "compositeGapScore": 12,
+      "regionalDiff": 6,
       "maxGapAxis": {
         "label": "디스플레이",
-        "videoScore": 60,
-        "textScore": 38,
-        "delta": 22
+        "videoScore": 73,
+        "textScore": 59,
+        "delta": 14
       },
-      "badges": [
-        "HYPE_GAP"
-      ],
-      "verdict": "영상 리뷰는 디스플레이를 60점으로 보지만 실사용 글은 38점에 그쳐, 이 축에서 22pt 과대평가가 가장 커요.",
+      "badges": [],
+      "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 디스플레이에서 영상 73 · 글 59로 14pt 수준이에요.",
       "mini": [
         {
           "label": "성능",
-          "video": 75,
-          "text": 71
+          "video": 67,
+          "text": 80
         },
         {
           "label": "배터리",
-          "video": 65,
-          "text": 60
+          "video": 80,
+          "text": 72
         },
         {
           "label": "디스플레이",
-          "video": 60,
-          "text": 38
+          "video": 73,
+          "text": 59
         },
         {
           "label": "발열·소음",
-          "video": 52,
-          "text": 62
+          "video": 82,
+          "text": 79
         },
         {
           "label": "휴대성·그립",
-          "video": 79,
-          "text": 63
+          "video": 85,
+          "text": 72
         },
         {
           "label": "내구성·AS",
-          "video": 42,
-          "text": 23
+          "video": 65,
+          "text": 67
         }
       ]
     },
@@ -119,54 +174,54 @@
       "nameKo": "해피해킹 HHKB",
       "nameEn": "HHKB Professional",
       "domain": "peripherals",
-      "harvestedAt": "2026-12-15T03:40:59.386Z",
-      "videos": 1,
-      "textDocs": 16,
-      "totalMentions": 61,
-      "videoComposite": 79,
-      "textComposite": 65,
-      "compositeGapScore": 10,
-      "regionalDiff": 2,
+      "harvestedAt": "2026-12-15T04:09:28.294Z",
+      "videos": 4,
+      "textDocs": 17,
+      "totalMentions": 73,
+      "videoComposite": 68,
+      "textComposite": 74,
+      "compositeGapScore": 6,
+      "regionalDiff": -15,
       "maxGapAxis": {
-        "label": "타건·클릭감",
-        "videoScore": 77,
-        "textScore": 67,
-        "delta": 10
+        "label": "소프트웨어",
+        "videoScore": 85,
+        "textScore": 77,
+        "delta": 8
       },
       "badges": [
-        "HYPE_GAP"
+        "KR_PENALTY"
       ],
-      "verdict": "영상 리뷰는 타건·클릭감을 77점으로 보지만 실사용 글은 67점에 그쳐, 이 축에서 10pt 과대평가가 가장 커요.",
+      "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 소프트웨어에서 영상 85 · 글 77로 8pt 수준이에요.",
       "mini": [
         {
           "label": "타건·클릭감",
-          "video": 77,
-          "text": 67
+          "video": 68,
+          "text": 75
         },
         {
           "label": "인체공학",
-          "video": 76,
-          "text": 62
+          "video": 61,
+          "text": 67
         },
         {
           "label": "연결성",
-          "video": 84,
-          "text": 74
+          "video": 82,
+          "text": 85
         },
         {
           "label": "소프트웨어",
-          "video": 76,
-          "text": 65
+          "video": 85,
+          "text": 77
         },
         {
           "label": "빌드품질",
-          "video": 76,
-          "text": 55
+          "video": 82,
+          "text": 69
         },
         {
           "label": "내구성·AS",
-          "video": 76,
-          "text": 53
+          "video": 74,
+          "text": 71
         }
       ]
     },
@@ -175,55 +230,52 @@
       "nameKo": "에어팟 맥스",
       "nameEn": "AirPods Max",
       "domain": "audio",
-      "harvestedAt": "2026-12-15T03:40:48.178Z",
-      "videos": 2,
-      "textDocs": 29,
-      "totalMentions": 73,
-      "videoComposite": 58,
-      "textComposite": 39,
-      "compositeGapScore": 15,
-      "regionalDiff": -22,
+      "harvestedAt": "2026-12-15T04:09:16.224Z",
+      "videos": 4,
+      "textDocs": 21,
+      "totalMentions": 62,
+      "videoComposite": 70,
+      "textComposite": 65,
+      "compositeGapScore": 5,
+      "regionalDiff": 11,
       "maxGapAxis": {
-        "label": "내구성·AS",
-        "videoScore": 53,
-        "textScore": 19,
-        "delta": 34
+        "label": "배터리",
+        "videoScore": 67,
+        "textScore": 56,
+        "delta": 11
       },
-      "badges": [
-        "HYPE_GAP",
-        "KR_PENALTY"
-      ],
-      "verdict": "영상 리뷰는 내구성·AS를 53점으로 보지만 실사용 글은 19점에 그쳐, 이 축에서 34pt 과대평가가 가장 커요.",
+      "badges": [],
+      "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 배터리에서 영상 67 · 글 56로 11pt 수준이에요.",
       "mini": [
         {
           "label": "음질",
-          "video": 79,
-          "text": 64
+          "video": 78,
+          "text": 72
         },
         {
           "label": "노이즈캔슬링",
-          "video": 68,
-          "text": 61
+          "video": 85,
+          "text": 79
         },
         {
           "label": "착용감",
-          "video": 41,
-          "text": 30
+          "video": 56,
+          "text": 53
         },
         {
           "label": "배터리",
-          "video": 46,
-          "text": 18
+          "video": 67,
+          "text": 56
         },
         {
           "label": "통화·마이크",
-          "video": 72,
-          "text": 62
+          "video": 82,
+          "text": 79
         },
         {
           "label": "내구성·AS",
-          "video": 53,
-          "text": 19
+          "video": 59,
+          "text": 62
         }
       ]
     },
@@ -232,54 +284,52 @@
       "nameKo": "로지텍 MX Master 3S",
       "nameEn": "Logitech MX Master 3S",
       "domain": "peripherals",
-      "harvestedAt": "2026-12-15T03:40:44.568Z",
+      "harvestedAt": "2026-12-15T04:09:12.391Z",
       "videos": 5,
-      "textDocs": 29,
-      "totalMentions": 85,
-      "videoComposite": 56,
-      "textComposite": 53,
+      "textDocs": 25,
+      "totalMentions": 79,
+      "videoComposite": 73,
+      "textComposite": 68,
       "compositeGapScore": 7,
-      "regionalDiff": -17,
+      "regionalDiff": -6,
       "maxGapAxis": {
-        "label": "내구성·AS",
-        "videoScore": 39,
-        "textScore": 23,
-        "delta": 16
+        "label": "연결성",
+        "videoScore": 72,
+        "textScore": 61,
+        "delta": 11
       },
-      "badges": [
-        "KR_PENALTY"
-      ],
-      "verdict": "영상 리뷰는 내구성·AS를 39점으로 보지만 실사용 글은 23점에 그쳐, 이 축에서 16pt 과대평가가 가장 커요.",
+      "badges": [],
+      "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 연결성에서 영상 72 · 글 61로 11pt 수준이에요.",
       "mini": [
         {
           "label": "타건·클릭감",
-          "video": 58,
-          "text": 61
+          "video": 74,
+          "text": 71
         },
         {
           "label": "인체공학",
-          "video": 64,
-          "text": 62
+          "video": 78,
+          "text": 73
         },
         {
           "label": "연결성",
-          "video": 54,
-          "text": 42
+          "video": 72,
+          "text": 61
         },
         {
           "label": "소프트웨어",
-          "video": 68,
-          "text": 63
+          "video": 84,
+          "text": 74
         },
         {
           "label": "빌드품질",
-          "video": 62,
-          "text": 36
+          "video": 82,
+          "text": 65
         },
         {
           "label": "내구성·AS",
-          "video": 39,
-          "text": 23
+          "video": 64,
+          "text": 55
         }
       ]
     },
@@ -288,54 +338,54 @@
       "nameKo": "리코 GR IIIx",
       "nameEn": "Ricoh GR IIIx",
       "domain": "camera",
-      "harvestedAt": "2026-12-15T03:40:12.483Z",
-      "videos": 1,
-      "textDocs": 29,
-      "totalMentions": 51,
-      "videoComposite": 57,
-      "textComposite": 73,
-      "compositeGapScore": 16,
-      "regionalDiff": -9,
+      "harvestedAt": "2026-12-15T04:08:57.679Z",
+      "videos": 2,
+      "textDocs": 25,
+      "totalMentions": 54,
+      "videoComposite": 84,
+      "textComposite": 81,
+      "compositeGapScore": 4,
+      "regionalDiff": 2,
       "maxGapAxis": {
-        "label": "휴대성",
-        "videoScore": 59,
-        "textScore": 86,
-        "delta": -27
+        "label": "배터리",
+        "videoScore": 85,
+        "textScore": 71,
+        "delta": 14
       },
       "badges": [
-        "SLEEPER_HIT"
+        "VERIFIED_GEM"
       ],
-      "verdict": "실사용 글이 휴대성을 영상보다 27pt 더 후하게 평가해요 (영상 57 · 글 73).",
+      "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 배터리에서 영상 85 · 글 71로 14pt 수준이에요.",
       "mini": [
         {
           "label": "화질",
-          "video": 62,
-          "text": 55
+          "video": 78,
+          "text": 78
         },
         {
           "label": "AF·반응속도",
-          "video": 53,
-          "text": 53
+          "video": 78,
+          "text": 70
         },
         {
           "label": "휴대성",
-          "video": 59,
-          "text": 86
+          "video": 90,
+          "text": 87
         },
         {
           "label": "배터리",
-          "video": 62,
-          "text": 68
+          "video": 85,
+          "text": 71
         },
         {
           "label": "조작성",
-          "video": 62,
-          "text": 56
+          "video": 82,
+          "text": 65
         },
         {
           "label": "내구성·AS",
-          "video": 62,
-          "text": 41
+          "video": 82,
+          "text": 69
         }
       ]
     },
@@ -344,54 +394,54 @@
       "nameKo": "맥북 프로 M4",
       "nameEn": "MacBook Pro M4",
       "domain": "laptop_pc",
-      "harvestedAt": "2026-12-15T03:40:01.278Z",
+      "harvestedAt": "2026-12-15T04:08:25.643Z",
       "videos": 2,
       "textDocs": 30,
-      "totalMentions": 65,
-      "videoComposite": 79,
-      "textComposite": 47,
-      "compositeGapScore": 30,
-      "regionalDiff": 4,
+      "totalMentions": 56,
+      "videoComposite": 84,
+      "textComposite": 65,
+      "compositeGapScore": 20,
+      "regionalDiff": 6,
       "maxGapAxis": {
         "label": "내구성·AS",
-        "videoScore": 82,
-        "textScore": 24,
-        "delta": 58
+        "videoScore": 86,
+        "textScore": 55,
+        "delta": 31
       },
       "badges": [
         "HYPE_GAP"
       ],
-      "verdict": "영상 리뷰는 내구성·AS를 82점으로 보지만 실사용 글은 24점에 그쳐, 이 축에서 58pt 과대평가가 가장 커요.",
+      "verdict": "영상 리뷰는 내구성·AS를 86점으로 보지만 실사용 글은 55점에 그쳐, 이 축에서 31pt 과대평가가 가장 커요.",
       "mini": [
         {
           "label": "성능",
-          "video": 70,
-          "text": 55
+          "video": 81,
+          "text": 66
         },
         {
           "label": "발열·소음",
-          "video": 69,
-          "text": 42
+          "video": 82,
+          "text": 60
         },
         {
           "label": "배터리",
-          "video": 76,
-          "text": 53
+          "video": 82,
+          "text": 73
         },
         {
           "label": "디스플레이",
-          "video": 90,
-          "text": 51
+          "video": 87,
+          "text": 67
         },
         {
           "label": "키보드·트랙패드",
-          "video": 76,
-          "text": 51
+          "video": 82,
+          "text": 69
         },
         {
           "label": "내구성·AS",
-          "video": 82,
-          "text": 24
+          "video": 86,
+          "text": 55
         }
       ]
     },
@@ -400,112 +450,54 @@
       "nameKo": "소니 WH-1000XM5",
       "nameEn": "Sony WH-1000XM5",
       "domain": "audio",
-      "harvestedAt": "2026-12-15T03:39:58.316Z",
+      "harvestedAt": "2026-12-15T04:08:13.843Z",
       "videos": 6,
-      "textDocs": 37,
-      "totalMentions": 117,
-      "videoComposite": 63,
-      "textComposite": 57,
-      "compositeGapScore": 19,
-      "regionalDiff": -37,
+      "textDocs": 38,
+      "totalMentions": 116,
+      "videoComposite": 78,
+      "textComposite": 73,
+      "compositeGapScore": 12,
+      "regionalDiff": -16,
       "maxGapAxis": {
         "label": "내구성·AS",
-        "videoScore": 68,
-        "textScore": 22,
-        "delta": 46
+        "videoScore": 84,
+        "textScore": 51,
+        "delta": 33
       },
       "badges": [
-        "HYPE_GAP",
         "KR_PENALTY"
       ],
-      "verdict": "영상 리뷰는 내구성·AS를 68점으로 보지만 실사용 글은 22점에 그쳐, 이 축에서 46pt 과대평가가 가장 커요.",
+      "verdict": "영상 리뷰는 내구성·AS를 84점으로 보지만 실사용 글은 51점에 그쳐, 이 축에서 33pt 과대평가가 가장 커요.",
       "mini": [
         {
           "label": "음질",
-          "video": 39,
-          "text": 62
+          "video": 66,
+          "text": 75
         },
         {
           "label": "노이즈캔슬링",
-          "video": 62,
-          "text": 65
+          "video": 75,
+          "text": 79
         },
         {
           "label": "착용감",
-          "video": 86,
-          "text": 52
+          "video": 90,
+          "text": 71
         },
         {
           "label": "배터리",
-          "video": 67,
-          "text": 60
+          "video": 80,
+          "text": 69
         },
         {
           "label": "통화·마이크",
-          "video": 67,
+          "video": 81,
+          "text": 66
+        },
+        {
+          "label": "내구성·AS",
+          "video": 84,
           "text": 51
-        },
-        {
-          "label": "내구성·AS",
-          "video": 68,
-          "text": 22
-        }
-      ]
-    },
-    {
-      "slug": "dyson-airstrait",
-      "nameKo": "다이슨 에어스트레이트",
-      "nameEn": "Dyson Airstrait",
-      "domain": "general_gear",
-      "harvestedAt": "2026-12-15T03:39:09.652Z",
-      "videos": 5,
-      "textDocs": 5,
-      "totalMentions": 22,
-      "videoComposite": 61,
-      "textComposite": 48,
-      "compositeGapScore": 22,
-      "regionalDiff": -50,
-      "maxGapAxis": {
-        "label": "가격 가치",
-        "videoScore": 79,
-        "textScore": 44,
-        "delta": 35
-      },
-      "badges": [
-        "HYPE_GAP",
-        "KR_PENALTY"
-      ],
-      "verdict": "영상 리뷰는 가격 가치를 79점으로 보지만 실사용 글은 44점에 그쳐, 이 축에서 35pt 과대평가가 가장 커요.",
-      "mini": [
-        {
-          "label": "성능·효과",
-          "video": 53,
-          "text": 68
-        },
-        {
-          "label": "사용 편의",
-          "video": 57,
-          "text": 47
-        },
-        {
-          "label": "소음",
-          "video": 44,
-          "text": 62
-        },
-        {
-          "label": "가격 가치",
-          "video": 79,
-          "text": 44
-        },
-        {
-          "label": "빌드품질",
-          "video": 64,
-          "text": 41
-        },
-        {
-          "label": "내구성·AS",
-          "video": 62,
-          "text": 62
         }
       ]
     }

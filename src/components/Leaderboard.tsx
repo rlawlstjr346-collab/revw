@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import { DOMAIN_LABEL } from "@/lib/axes";
+import { isVerified } from "@/lib/cleanroom-compiler";
 import type { Domain, ManifestEntry } from "@/lib/types";
 import { SpreadBar } from "./charts";
 
@@ -10,7 +11,7 @@ type Tab = "gap" | "hype" | "verified" | "region";
 const TABS: { key: Tab; label: string; hint: string }[] = [
   { key: "gap", label: "전체 괴리 순위 Δ↑", hint: "6개 축 가중 평균 격차가 큰 순서" },
   { key: "hype", label: "영상 과열 주의", hint: "영상 종합이 실사용 글 종합보다 높은 기기" },
-  { key: "verified", label: "글·영상 검증 명기", hint: "영상과 글의 종합 격차 8pt 미만, 두 점수 모두 높은 순" },
+  { key: "verified", label: "글·영상 검증 명기", hint: "영상·글 모두 75 이상, 종합 격차 8pt 미만, 15pt 넘는 축 없음" },
   { key: "region", label: "국내외 온도차", hint: "국내와 해외 평가 차이가 큰 순서" },
 ];
 
@@ -23,7 +24,7 @@ function rows(list: ManifestEntry[], tab: Tab): ManifestEntry[] {
       return list.filter((e) => g(e) > 0).sort((a, b) => g(b) - g(a));
     case "verified":
       return list
-        .filter((e) => Math.abs(g(e)) < 8)
+        .filter((e) => isVerified(e.videoComposite, e.textComposite, e.maxGapAxis.delta))
         .sort((a, b) => Math.min(b.videoComposite, b.textComposite) - Math.min(a.videoComposite, a.textComposite));
     case "region":
       return [...list].sort((a, b) => Math.abs(b.regionalDiff) - Math.abs(a.regionalDiff));

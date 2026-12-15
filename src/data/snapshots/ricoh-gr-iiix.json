@@ -42,14 +42,14 @@
       "label": "내구성·AS"
     }
   ],
-  "harvestedAt": "2026-12-15T03:40:12.483Z",
-  "durationMs": 9003,
+  "harvestedAt": "2026-12-15T04:08:57.679Z",
+  "durationMs": 827,
   "counts": {
-    "videos": 1,
-    "textDocs": 29,
-    "totalMentions": 51,
+    "videos": 2,
+    "textDocs": 25,
+    "totalMentions": 54,
     "byChannel": {
-      "naver": 21,
+      "naver": 26,
       "youtube": 8,
       "hn": 18,
       "lemmy": 14,
@@ -60,86 +60,86 @@
     {
       "key": "image",
       "label": "화질",
-      "videoScore": 62,
-      "textScore": 55,
-      "delta": 7,
-      "videoN": 0,
-      "textN": 9
+      "videoScore": 78,
+      "textScore": 78,
+      "delta": 0,
+      "videoN": 4,
+      "textN": 7
     },
     {
       "key": "af",
       "label": "AF·반응속도",
-      "videoScore": 53,
-      "textScore": 53,
-      "delta": 0,
-      "videoN": 1,
-      "textN": 7
+      "videoScore": 78,
+      "textScore": 70,
+      "delta": 8,
+      "videoN": 3,
+      "textN": 6
     },
     {
       "key": "portability",
       "label": "휴대성",
-      "videoScore": 59,
-      "textScore": 86,
-      "delta": -27,
-      "videoN": 2,
-      "textN": 29
+      "videoScore": 90,
+      "textScore": 87,
+      "delta": 3,
+      "videoN": 7,
+      "textN": 22
     },
     {
       "key": "battery",
       "label": "배터리",
-      "videoScore": 62,
-      "textScore": 68,
-      "delta": -6,
-      "videoN": 0,
-      "textN": 0
+      "videoScore": 85,
+      "textScore": 71,
+      "delta": 14,
+      "videoN": 1,
+      "textN": 1
     },
     {
       "key": "handling",
       "label": "조작성",
-      "videoScore": 62,
-      "textScore": 56,
-      "delta": 6,
+      "videoScore": 82,
+      "textScore": 65,
+      "delta": 17,
       "videoN": 0,
-      "textN": 1
+      "textN": 2
     },
     {
       "key": "durability",
       "label": "내구성·AS",
-      "videoScore": 62,
-      "textScore": 41,
-      "delta": 21,
+      "videoScore": 82,
+      "textScore": 69,
+      "delta": 13,
       "videoN": 0,
-      "textN": 2
+      "textN": 1
     }
   ],
-  "videoComposite": 57,
-  "textComposite": 73,
-  "compositeGapScore": 16,
+  "videoComposite": 84,
+  "textComposite": 81,
+  "compositeGapScore": 4,
   "maxGapAxis": {
-    "key": "portability",
-    "label": "휴대성",
-    "videoScore": 59,
-    "textScore": 86,
-    "delta": -27,
-    "videoN": 2,
-    "textN": 29
+    "key": "battery",
+    "label": "배터리",
+    "videoScore": 85,
+    "textScore": 71,
+    "delta": 14,
+    "videoN": 1,
+    "textN": 1
   },
   "badges": [
-    "SLEEPER_HIT"
+    "VERIFIED_GEM"
   ],
-  "verdict": "실사용 글이 휴대성을 영상보다 27pt 더 후하게 평가해요 (영상 57 · 글 73).",
+  "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 배터리에서 영상 85 · 글 71로 14pt 수준이에요.",
   "regional": {
-    "krScore": 63,
-    "globalScore": 72,
-    "diff": -9,
-    "krN": 26,
+    "krScore": 80,
+    "globalScore": 78,
+    "diff": 2,
+    "krN": 29,
     "globalN": 25,
-    "cause": "국내가 화질을 더 박하게 봐요",
+    "cause": "국내외 평가가 거의 같아요",
     "krComplaints": [
-      "색감",
       "수리·교환 경험",
-      "먼지 유입",
-      "센서 먼지"
+      "그립",
+      "고장",
+      "색감"
     ],
     "globalComplaints": [
       "반응 지연",
@@ -151,26 +151,26 @@
     {
       "channel": "naver",
       "label": "네이버 블로그",
-      "docs": 14,
-      "share": 46.7,
-      "pos": 9,
-      "neu": 2,
-      "neg": 3
+      "docs": 10,
+      "share": 37,
+      "pos": 7,
+      "neu": 1,
+      "neg": 2
     },
     {
       "channel": "youtube",
       "label": "YouTube 리뷰",
-      "docs": 1,
-      "share": 3.3,
-      "pos": 0,
+      "docs": 2,
+      "share": 7.4,
+      "pos": 2,
       "neu": 0,
-      "neg": 1
+      "neg": 0
     },
     {
       "channel": "hn",
       "label": "Hacker News",
       "docs": 7,
-      "share": 23.3,
+      "share": 25.9,
       "pos": 4,
       "neu": 2,
       "neg": 1
@@ -179,7 +179,7 @@
       "channel": "lemmy",
       "label": "Lemmy",
       "docs": 7,
-      "share": 23.3,
+      "share": 25.9,
       "pos": 5,
       "neu": 0,
       "neg": 2
@@ -188,7 +188,7 @@
       "channel": "discourse",
       "label": "Discourse 포럼",
       "docs": 1,
-      "share": 3.3,
+      "share": 3.7,
       "pos": 1,
       "neu": 0,
       "neg": 0
@@ -215,20 +215,6 @@
       "sec": 551,
       "label": "AF·반응속도 구간",
       "url": "https://www.youtube.com/watch?v=oEg0JKIkSTk&t=551s"
-    },
-    {
-      "videoId": "Qs8R-t7MNtc",
-      "channelName": "두유원호 DYWH",
-      "sec": 55,
-      "label": "휴대성 구간",
-      "url": "https://www.youtube.com/watch?v=Qs8R-t7MNtc&t=55s"
-    },
-    {
-      "videoId": "Qs8R-t7MNtc",
-      "channelName": "두유원호 DYWH",
-      "sec": 102,
-      "label": "화질 구간",
-      "url": "https://www.youtube.com/watch?v=Qs8R-t7MNtc&t=102s"
     }
   ],
   "testimonies": [
@@ -271,22 +257,21 @@
       "context": [
         "실사용 글",
         "국내",
-        "장기 실사용",
         "바지 주머니"
       ],
-      "text": "국내 블로그 실사용 글 8건에서는 바지 주머니를 휴대성의 장점으로 꼽았다고 했어요.",
-      "mentionCount": 8,
+      "text": "국내 블로그 실사용 글 6건에서는 바지 주머니를 휴대성의 장점으로 꼽았다고 했어요.",
+      "mentionCount": 6,
       "sources": [
         {
-          "url": "https://blog.naver.com/natcyan/223718537296",
+          "url": "https://blog.naver.com/amugeona9999/224393664534",
           "label": "blog.naver.com"
         },
         {
-          "url": "https://blog.naver.com/whytechman/224452564278",
+          "url": "https://blog.naver.com/gaseungbee/224438319521",
           "label": "blog.naver.com"
         },
         {
-          "url": "https://blog.naver.com/lumitory/224100609251",
+          "url": "https://blog.naver.com/s-four/224153972623",
           "label": "blog.naver.com"
         }
       ]
@@ -319,32 +304,6 @@
       "id": "t4",
       "axis": "image",
       "axisLabel": "화질",
-      "polarity": -1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용",
-        "색감"
-      ],
-      "text": "국내 블로그 실사용 글 2건에서는 화질 중에서도 색감 쪽이 기대에 못 미쳤다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/psa_day/224264992254",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/shshsh7551/224015167066",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t5",
-      "axis": "image",
-      "axisLabel": "화질",
       "polarity": 1,
       "medium": "text",
       "region": "global",
@@ -367,7 +326,7 @@
       ]
     },
     {
-      "id": "t6",
+      "id": "t5",
       "axis": "af",
       "axisLabel": "AF·반응속도",
       "polarity": -1,
@@ -391,29 +350,71 @@
       ]
     },
     {
+      "id": "t6",
+      "axis": "image",
+      "axisLabel": "화질",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내",
+        "색감"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 색감을 화질의 장점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=oEg0JKIkSTk&t=336s",
+          "label": "YouTube · 디에디트 THE EDIT"
+        }
+      ]
+    },
+    {
       "id": "t7",
-      "axis": "durability",
-      "axisLabel": "내구성·AS",
+      "axis": "handling",
+      "axisLabel": "조작성",
       "polarity": -1,
       "medium": "text",
       "region": "kr",
       "context": [
         "실사용 글",
         "국내",
+        "2년 사용",
         "장기 실사용",
-        "센서 먼지"
+        "그립"
       ],
-      "text": "국내 블로그 실사용 글 1건에서는 내구성·AS 면에서 먼지 유입이 거슬렸다고 했어요.",
+      "text": "국내 블로그 실사용 글 1건에서는 2년 정도 쓰고 나니 그립 쪽에서 수리·교환 경험이 나타났다고 했어요.",
       "mentionCount": 1,
       "sources": [
         {
-          "url": "https://blog.naver.com/lumitory/224100609251",
+          "url": "https://blog.naver.com/j_familylog/224037999109",
           "label": "blog.naver.com"
         }
       ]
     },
     {
       "id": "t8",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 넉넉한 사용시간이 배터리 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=oEg0JKIkSTk&t=786s",
+          "label": "YouTube · 디에디트 THE EDIT"
+        }
+      ]
+    },
+    {
+      "id": "t9",
       "axis": "durability",
       "axisLabel": "내구성·AS",
       "polarity": -1,
@@ -424,17 +425,37 @@
         "국내",
         "장기 실사용"
       ],
-      "text": "국내 블로그 실사용 글 1건에서는 수리·교환 경험이 내구성·AS 평가를 끌어내렸다고 했어요.",
+      "text": "국내 블로그 실사용 글 1건에서는 내구성·AS 면에서 고장이 거슬렸다고 했어요.",
       "mentionCount": 1,
       "sources": [
         {
-          "url": "https://blog.naver.com/shshsh7551/224015167066",
+          "url": "https://blog.naver.com/nhch0/224384987686",
           "label": "blog.naver.com"
         }
       ]
     },
     {
-      "id": "t9",
+      "id": "t10",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 수리·교환 경험이 배터리 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/songsoo88/224504038099",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t11",
       "axis": "handling",
       "axisLabel": "조작성",
       "polarity": -1,
@@ -454,37 +475,52 @@
       ]
     },
     {
-      "id": "t10",
+      "id": "t12",
       "axis": "portability",
       "axisLabel": "휴대성",
       "polarity": 1,
-      "medium": "text",
+      "medium": "video",
       "region": "kr",
       "context": [
-        "실사용 글",
+        "영상 리뷰",
         "국내",
-        "장기 실사용",
         "바지 주머니"
       ],
-      "text": "국내 블로그 실사용 글 3건에서는 바지 주머니의 편안함을 장점으로 꼽았다고 했어요.",
-      "mentionCount": 3,
+      "text": "국내 유튜브 리뷰 2편에서는 휴대성 중에서도 바지 주머니 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 2,
       "sources": [
         {
-          "url": "https://blog.naver.com/natcyan/223718537296",
-          "label": "blog.naver.com"
+          "url": "https://www.youtube.com/watch?v=oEg0JKIkSTk&t=145s",
+          "label": "YouTube · 디에디트 THE EDIT"
         },
         {
-          "url": "https://blog.naver.com/lee6584_/224301649049",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/gabjoomma/223706828988",
-          "label": "blog.naver.com"
+          "url": "https://www.youtube.com/watch?v=nPNVdMLw5cc",
+          "label": "YouTube · 개인의 시선"
         }
       ]
     },
     {
-      "id": "t11",
+      "id": "t13",
+      "axis": "af",
+      "axisLabel": "AF·반응속도",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 AF·반응속도만큼은 흠잡을 데가 없었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=oEg0JKIkSTk&t=725s",
+          "label": "YouTube · 디에디트 THE EDIT"
+        }
+      ]
+    },
+    {
+      "id": "t14",
       "axis": "image",
       "axisLabel": "화질",
       "polarity": 1,
@@ -503,75 +539,6 @@
           "label": "rss.ponder.cat"
         }
       ]
-    },
-    {
-      "id": "t12",
-      "axis": "af",
-      "axisLabel": "AF·반응속도",
-      "polarity": -1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내"
-      ],
-      "text": "국내 블로그 실사용 글 1건에서는 반응 지연이 분명히 거슬렸다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/lee6584_/224301649049",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t13",
-      "axis": "portability",
-      "axisLabel": "휴대성",
-      "polarity": -1,
-      "medium": "text",
-      "region": "global",
-      "context": [
-        "실사용 글",
-        "해외",
-        "바지 주머니"
-      ],
-      "text": "해외 포럼 실사용 글 2건에서는 바지 주머니를 휴대성의 가장 아쉬운 지점으로 꼽았다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://news.ycombinator.com/item?id=45189629",
-          "label": "news.ycombinator.com"
-        },
-        {
-          "url": "https://lemmy.world/comment/11069253",
-          "label": "lemmy.world"
-        }
-      ]
-    },
-    {
-      "id": "t14",
-      "axis": "portability",
-      "axisLabel": "휴대성",
-      "polarity": 1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내"
-      ],
-      "text": "국내 블로그 실사용 글 2건에서는 휴대성 부분이 가장 만족스러웠다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/sherrychin2/224262930405",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/tip-for-wordpress/223849916287",
-          "label": "blog.naver.com"
-        }
-      ]
     }
   ],
   "runs": [
@@ -579,12 +546,12 @@
       "channel": "naver",
       "ok": true,
       "ms": 2,
-      "docs": 21
+      "docs": 26
     },
     {
       "channel": "youtube",
       "ok": true,
-      "ms": 9003,
+      "ms": 826,
       "docs": 8
     },
     {

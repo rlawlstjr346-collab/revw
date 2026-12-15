@@ -42,14 +42,14 @@
       "label": "내구성·AS"
     }
   ],
-  "harvestedAt": "2026-12-15T03:40:44.568Z",
-  "durationMs": 865,
+  "harvestedAt": "2026-12-15T04:09:12.391Z",
+  "durationMs": 12507,
   "counts": {
     "videos": 5,
-    "textDocs": 29,
-    "totalMentions": 85,
+    "textDocs": 25,
+    "totalMentions": 79,
     "byChannel": {
-      "naver": 23,
+      "naver": 20,
       "youtube": 16,
       "hn": 29,
       "lemmy": 22,
@@ -60,91 +60,89 @@
     {
       "key": "feel",
       "label": "타건·클릭감",
-      "videoScore": 58,
-      "textScore": 61,
-      "delta": -3,
+      "videoScore": 74,
+      "textScore": 71,
+      "delta": 3,
       "videoN": 6,
-      "textN": 28
+      "textN": 26
     },
     {
       "key": "ergonomics",
       "label": "인체공학",
-      "videoScore": 64,
-      "textScore": 62,
-      "delta": 2,
+      "videoScore": 78,
+      "textScore": 73,
+      "delta": 5,
       "videoN": 4,
       "textN": 11
     },
     {
       "key": "connectivity",
       "label": "연결성",
-      "videoScore": 54,
-      "textScore": 42,
-      "delta": 12,
+      "videoScore": 72,
+      "textScore": 61,
+      "delta": 11,
       "videoN": 4,
-      "textN": 15
+      "textN": 14
     },
     {
       "key": "software",
       "label": "소프트웨어",
-      "videoScore": 68,
-      "textScore": 63,
-      "delta": 5,
+      "videoScore": 84,
+      "textScore": 74,
+      "delta": 10,
       "videoN": 1,
       "textN": 5
     },
     {
       "key": "build",
       "label": "빌드품질",
-      "videoScore": 62,
-      "textScore": 36,
-      "delta": 26,
+      "videoScore": 82,
+      "textScore": 65,
+      "delta": 17,
       "videoN": 0,
-      "textN": 3
+      "textN": 2
     },
     {
       "key": "durability",
       "label": "내구성·AS",
-      "videoScore": 39,
-      "textScore": 23,
-      "delta": 16,
+      "videoScore": 64,
+      "textScore": 55,
+      "delta": 9,
       "videoN": 3,
-      "textN": 5
+      "textN": 3
     }
   ],
-  "videoComposite": 56,
-  "textComposite": 53,
+  "videoComposite": 73,
+  "textComposite": 68,
   "compositeGapScore": 7,
   "maxGapAxis": {
-    "key": "durability",
-    "label": "내구성·AS",
-    "videoScore": 39,
-    "textScore": 23,
-    "delta": 16,
-    "videoN": 3,
-    "textN": 5
+    "key": "connectivity",
+    "label": "연결성",
+    "videoScore": 72,
+    "textScore": 61,
+    "delta": 11,
+    "videoN": 4,
+    "textN": 14
   },
-  "badges": [
-    "KR_PENALTY"
-  ],
-  "verdict": "영상 리뷰는 내구성·AS를 39점으로 보지만 실사용 글은 23점에 그쳐, 이 축에서 16pt 과대평가가 가장 커요.",
+  "badges": [],
+  "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 연결성에서 영상 72 · 글 61로 11pt 수준이에요.",
   "regional": {
-    "krScore": 36,
-    "globalScore": 53,
-    "diff": -17,
-    "krN": 21,
+    "krScore": 60,
+    "globalScore": 66,
+    "diff": -6,
+    "krN": 15,
     "globalN": 64,
-    "cause": "국내가 타건·클릭감을 더 박하게 봐요",
+    "cause": "국내가 연결성을 더 박하게 봐요",
     "krComplaints": [
+      "고장",
       "벗겨짐",
-      "초기 불량",
       "손목 각도",
-      "착용 압박"
+      "스크롤 휠"
     ],
     "globalComplaints": [
       "반응 지연",
-      "스위치",
       "블루투스 연결",
+      "스위치",
       "클릭 버튼"
     ]
   },
@@ -152,17 +150,17 @@
     {
       "channel": "naver",
       "label": "네이버 블로그",
-      "docs": 10,
-      "share": 29.4,
-      "pos": 3,
+      "docs": 6,
+      "share": 20,
+      "pos": 2,
       "neu": 0,
-      "neg": 7
+      "neg": 4
     },
     {
       "channel": "youtube",
       "label": "YouTube 리뷰",
       "docs": 5,
-      "share": 14.7,
+      "share": 16.7,
       "pos": 1,
       "neu": 2,
       "neg": 2
@@ -171,16 +169,16 @@
       "channel": "hn",
       "label": "Hacker News",
       "docs": 9,
-      "share": 26.5,
+      "share": 30,
       "pos": 3,
-      "neu": 1,
-      "neg": 5
+      "neu": 0,
+      "neg": 6
     },
     {
       "channel": "lemmy",
       "label": "Lemmy",
       "docs": 8,
-      "share": 23.5,
+      "share": 26.7,
       "pos": 6,
       "neu": 1,
       "neg": 1
@@ -189,7 +187,7 @@
       "channel": "discourse",
       "label": "Discourse 포럼",
       "docs": 2,
-      "share": 5.9,
+      "share": 6.7,
       "pos": 1,
       "neu": 0,
       "neg": 1
@@ -322,12 +320,12 @@
       "mentionCount": 3,
       "sources": [
         {
-          "url": "https://rss.ponder.cat/post/217080",
-          "label": "rss.ponder.cat"
-        },
-        {
           "url": "https://ibbit.at/post/102589",
           "label": "ibbit.at"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/217080",
+          "label": "rss.ponder.cat"
         },
         {
           "url": "https://www.keebtalk.com/t/guide-to-mechanical-mice-the-best-friend-to-your-mechanical-keyboard/22867/1",
@@ -337,6 +335,37 @@
     },
     {
       "id": "t4",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "1년 사용",
+        "장기 실사용",
+        "스크롤 휠"
+      ],
+      "text": "국내 블로그 실사용 글 3건에서는 1년 정도 쓰고 나니 스크롤 휠 쪽에서 고장이 나타났다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/qoddl153/224498860359",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/pickguide_/224497905665",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/newtent_/224470973828",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t5",
       "axis": "ergonomics",
       "axisLabel": "인체공학",
       "polarity": 1,
@@ -352,21 +381,21 @@
       "mentionCount": 3,
       "sources": [
         {
-          "url": "https://rss.ponder.cat/post/217080",
-          "label": "rss.ponder.cat"
-        },
-        {
           "url": "https://news.ycombinator.com/item?id=41338344",
           "label": "news.ycombinator.com"
         },
         {
           "url": "https://ibbit.at/post/102589",
           "label": "ibbit.at"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/217080",
+          "label": "rss.ponder.cat"
         }
       ]
     },
     {
-      "id": "t5",
+      "id": "t6",
       "axis": "connectivity",
       "axisLabel": "연결성",
       "polarity": 1,
@@ -391,28 +420,36 @@
       ]
     },
     {
-      "id": "t6",
-      "axis": "durability",
-      "axisLabel": "내구성·AS",
-      "polarity": -1,
+      "id": "t7",
+      "axis": "software",
+      "axisLabel": "소프트웨어",
+      "polarity": 1,
       "medium": "text",
-      "region": "kr",
+      "region": "global",
       "context": [
         "실사용 글",
-        "국내",
+        "해외",
         "장기 실사용"
       ],
-      "text": "국내 블로그 실사용 글 1건에서는 내구성·AS 면에서 초기 불량이 거슬렸다고 했어요.",
-      "mentionCount": 1,
+      "text": "해외 포럼 실사용 글 3건에서는 소프트웨어 부분이 가장 만족스러웠다고 했어요.",
+      "mentionCount": 3,
       "sources": [
         {
-          "url": "https://blog.naver.com/love_asap/224251904008",
-          "label": "blog.naver.com"
+          "url": "https://news.ycombinator.com/item?id=34175015",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/217080",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://lemmy.world/comment/6797441",
+          "label": "lemmy.world"
         }
       ]
     },
     {
-      "id": "t7",
+      "id": "t8",
       "axis": "durability",
       "axisLabel": "내구성·AS",
       "polarity": -1,
@@ -432,7 +469,7 @@
       ]
     },
     {
-      "id": "t8",
+      "id": "t9",
       "axis": "ergonomics",
       "axisLabel": "인체공학",
       "polarity": -1,
@@ -449,31 +486,6 @@
         {
           "url": "https://rss.ponder.cat/post/182791",
           "label": "rss.ponder.cat"
-        }
-      ]
-    },
-    {
-      "id": "t9",
-      "axis": "software",
-      "axisLabel": "소프트웨어",
-      "polarity": 1,
-      "medium": "text",
-      "region": "global",
-      "context": [
-        "실사용 글",
-        "해외",
-        "장기 실사용"
-      ],
-      "text": "해외 포럼 실사용 글 2건에서는 소프트웨어만큼은 흠잡을 데가 없었다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://rss.ponder.cat/post/217080",
-          "label": "rss.ponder.cat"
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=34175015",
-          "label": "news.ycombinator.com"
         }
       ]
     },
@@ -593,19 +605,19 @@
     {
       "channel": "naver",
       "ok": true,
-      "ms": 2,
-      "docs": 23
+      "ms": 1,
+      "docs": 20
     },
     {
       "channel": "youtube",
       "ok": true,
-      "ms": 864,
+      "ms": 12507,
       "docs": 16
     },
     {
       "channel": "hn",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "docs": 29
     },
     {

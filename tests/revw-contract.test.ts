@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import path from "node:path";
 import { describe, expect, it } from "vitest";
-import { composeSentence, josa } from "@/lib/cleanroom-compiler";
+import { composeSentence, josa, normTerm } from "@/lib/cleanroom-compiler";
 import { chosung, matchCatalog, resolveDevice } from "@/lib/device-resolver";
 import { extractMentions } from "@/lib/fact-extractor";
 import { AXES } from "@/lib/axes";
@@ -92,11 +92,27 @@ describe("bootstrapped real snapshots", () => {
         }
       });
 
+      it("uses the consumer score scale (32–95, neutral priors 80 / 74)", () => {
+        for (const a of s.axisScores) {
+          for (const v of [a.videoScore, a.textScore]) {
+            expect(v).toBeGreaterThanOrEqual(32);
+            expect(v).toBeLessThanOrEqual(95);
+          }
+          // no evidence on a side → exactly the neutral prior on the display scale
+          if (a.videoN === 0) expect(a.videoScore).toBe(Math.round(32 + 63 * 0.8));
+          if (a.textN === 0) expect(a.textScore).toBe(Math.round(32 + 63 * 0.74));
+        }
+      });
+
+      it("never shows a verified badge next to an alert-level gap", () => {
+        if (s.badges.includes("VERIFIED_GEM")) expect(Math.abs(s.maxGapAxis.delta)).toBeLessThan(15);
+      });
+
       it("does not let thin axes collapse or carry a gap", () => {
         for (const a of s.axisScores) {
           // 1–2 mentions on a side cannot push that side below 30 (m=5, prior band 62–76)
-          if (a.videoN > 0 && a.videoN <= 2) expect(a.videoScore).toBeGreaterThanOrEqual(30);
-          if (a.textN > 0 && a.textN <= 2) expect(a.textScore).toBeGreaterThanOrEqual(30);
+          if (a.videoN > 0 && a.videoN <= 2) expect(a.videoScore).toBeGreaterThanOrEqual(55);
+          if (a.textN > 0 && a.textN <= 2) expect(a.textScore).toBeGreaterThanOrEqual(55);
         }
         expect(s.maxGapAxis.videoN * s.maxGapAxis.textN).toBeGreaterThan(0);
       });
@@ -104,6 +120,7 @@ describe("bootstrapped real snapshots", () => {
       it("renders every testimony as indirect speech with real sources", () => {
         for (const t of s.testimonies) {
           expect(t.text).toMatch(TESTIMONY_END);
+          expect(t.text).not.toMatch(/&[a-z#0-9]+;|을를|이가|은는|\s{2}/);
           // clean-room: no copied foreign sentence (5+ consecutive Latin words)
           expect(t.text).not.toMatch(/(?:[A-Za-z]+\s+){4}[A-Za-z]+/);
           expect(t.sources.length).toBeGreaterThan(0);
@@ -188,6 +205,12 @@ describe("clean-room compiler", () => {
             const t = composeSentence({ subject: "해외 포럼 실사용 글", count: 2, unit: "건", polarity, axisLabel: "내구성·AS", term, part, duration, axisKey: "durability" });
             expect(t).toMatch(TESTIMONY_END);
           }
+  });
+
+  it("keeps axis-specific quality words on their own axis", () => {
+    expect(normTerm("휴대성", "image", 1)).toBe("만족도");
+    expect(normTerm("휴대성", "portability", 1)).toBe("휴대성");
+    expect(normTerm("착용 압박", "battery", -1)).toBe("아쉬움");
   });
 
   it("never echoes the same noun twice", () => {

@@ -235,9 +235,11 @@ export async function harvestYouTube(
   axes: AxisDef[],
   pre?: Promise<RawVideo[]>,
 ): Promise<YouTubeHarvest> {
-  const [ko, en] = await Promise.allSettled([
-    pre ?? searchYouTube(`${device.queryKo} 리뷰 단점`, "kr"),
+  // neutral representative reviews; "장단점" is a balanced auxiliary, never a cons-only query
+  const [ko, en, koAux] = await Promise.allSettled([
+    pre ?? searchYouTube(`${device.queryKo} 리뷰`, "kr"),
     searchYouTube(`${device.queryEn} review`, "global"),
+    searchYouTube(`${device.queryKo} 장단점`, "kr"),
   ]);
   if (ko.status === "rejected" && en.status === "rejected") {
     const why = (r: PromiseRejectedResult) => `${(r.reason as Error).name}:${(r.reason as Error).message}`.slice(0, 60);
@@ -246,7 +248,7 @@ export async function harvestYouTube(
   const pick = (r: PromiseSettledResult<RawVideo[]>) =>
     (r.status === "fulfilled" ? r.value : []).filter((v) => isRelevant(`${v.title} ${v.snippet}`, device.matchGroups)).slice(0, 8);
   const seen = new Set<string>();
-  const list = [...pick(ko), ...pick(en)].filter((v) => !seen.has(v.videoId) && !!seen.add(v.videoId));
+  const list = [...pick(ko), ...pick(en), ...pick(koAux).slice(0, 4)].filter((v) => !seen.has(v.videoId) && !!seen.add(v.videoId));
 
   const domainKey = `v${EXTRACTOR_VERSION}:${device.domain}:${device.slug}`;
   const deep = [

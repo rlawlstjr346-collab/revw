@@ -44,7 +44,7 @@ export async function harvestDevice(query: string, opts: HarvestOptions = {}): P
   // co-occurrence refinement for unknown model names (titles are read in RAM only)
   let preKo: Promise<RawVideo[]> | undefined;
   if (!device.fromCatalog) {
-    preKo = searchYouTube(`${device.queryKo} 리뷰 단점`, "kr");
+    preKo = searchYouTube(`${device.queryKo} 리뷰`, "kr");
     const titles = await preKo.then((vs) => vs.map((v) => v.title)).catch(() => [] as string[]);
     device = refineWithTitles(device, titles);
     hit = await cachedHit();

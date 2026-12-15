@@ -42,14 +42,14 @@
       "label": "내구성·AS"
     }
   ],
-  "harvestedAt": "2026-12-15T03:40:48.178Z",
-  "durationMs": 1406,
+  "harvestedAt": "2026-12-15T04:09:16.224Z",
+  "durationMs": 1628,
   "counts": {
-    "videos": 2,
-    "textDocs": 29,
-    "totalMentions": 73,
+    "videos": 4,
+    "textDocs": 21,
+    "totalMentions": 62,
     "byChannel": {
-      "naver": 17,
+      "naver": 16,
       "youtube": 16,
       "hn": 44,
       "lemmy": 22,
@@ -60,119 +60,115 @@
     {
       "key": "sound",
       "label": "음질",
-      "videoScore": 79,
-      "textScore": 64,
-      "delta": 15,
-      "videoN": 9,
-      "textN": 12
+      "videoScore": 78,
+      "textScore": 72,
+      "delta": 6,
+      "videoN": 10,
+      "textN": 13
     },
     {
       "key": "anc",
       "label": "노이즈캔슬링",
-      "videoScore": 68,
-      "textScore": 61,
-      "delta": 7,
-      "videoN": 1,
-      "textN": 6
+      "videoScore": 85,
+      "textScore": 79,
+      "delta": 6,
+      "videoN": 6,
+      "textN": 4
     },
     {
       "key": "comfort",
       "label": "착용감",
-      "videoScore": 41,
-      "textScore": 30,
-      "delta": 11,
-      "videoN": 12,
-      "textN": 13
+      "videoScore": 56,
+      "textScore": 53,
+      "delta": 3,
+      "videoN": 8,
+      "textN": 9
     },
     {
       "key": "battery",
       "label": "배터리",
-      "videoScore": 46,
-      "textScore": 18,
-      "delta": 28,
+      "videoScore": 67,
+      "textScore": 56,
+      "delta": 11,
       "videoN": 2,
-      "textN": 8
+      "textN": 4
     },
     {
       "key": "mic",
       "label": "통화·마이크",
-      "videoScore": 72,
-      "textScore": 62,
-      "delta": 10,
-      "videoN": 2,
+      "videoScore": 82,
+      "textScore": 79,
+      "delta": 3,
+      "videoN": 0,
       "textN": 0
     },
     {
       "key": "durability",
       "label": "내구성·AS",
-      "videoScore": 53,
-      "textScore": 19,
-      "delta": 34,
-      "videoN": 1,
-      "textN": 7
+      "videoScore": 59,
+      "textScore": 62,
+      "delta": -3,
+      "videoN": 4,
+      "textN": 2
     }
   ],
-  "videoComposite": 58,
-  "textComposite": 39,
-  "compositeGapScore": 15,
+  "videoComposite": 70,
+  "textComposite": 65,
+  "compositeGapScore": 5,
   "maxGapAxis": {
-    "key": "durability",
-    "label": "내구성·AS",
-    "videoScore": 53,
-    "textScore": 19,
-    "delta": 34,
-    "videoN": 1,
-    "textN": 7
+    "key": "battery",
+    "label": "배터리",
+    "videoScore": 67,
+    "textScore": 56,
+    "delta": 11,
+    "videoN": 2,
+    "textN": 4
   },
-  "badges": [
-    "HYPE_GAP",
-    "KR_PENALTY"
-  ],
-  "verdict": "영상 리뷰는 내구성·AS를 53점으로 보지만 실사용 글은 19점에 그쳐, 이 축에서 34pt 과대평가가 가장 커요.",
+  "badges": [],
+  "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 배터리에서 영상 67 · 글 56로 11pt 수준이에요.",
   "regional": {
-    "krScore": 24,
-    "globalScore": 46,
-    "diff": -22,
-    "krN": 20,
-    "globalN": 53,
-    "cause": "국내가 내구성·AS를 더 박하게 봐요",
+    "krScore": 69,
+    "globalScore": 58,
+    "diff": 11,
+    "krN": 8,
+    "globalN": 54,
+    "cause": "해외가 내구성·AS를 더 박하게 봐요",
     "krComplaints": [
       "수리·교환 경험",
       "고장",
-      "연결 끊김",
-      "초기 불량"
+      "갈라짐"
     ],
     "globalComplaints": [
-      "무게 부담",
       "수리·교환 경험",
+      "무게 부담",
       "착용 압박",
-      "짧은 사용시간"
+      "열감·땀"
     ]
   },
   "platforms": [
     {
       "channel": "naver",
       "label": "네이버 블로그",
-      "docs": 11,
-      "share": 35.5,
-      "pos": 2,
+      "docs": 3,
+      "share": 12,
+      "pos": 1,
       "neu": 0,
-      "neg": 9
+      "neg": 2
     },
     {
       "channel": "youtube",
       "label": "YouTube 리뷰",
-      "docs": 2,
-      "share": 6.5,
-      "pos": 1,
+      "docs": 4,
+      "share": 16,
+      "pos": 2,
       "neu": 0,
-      "neg": 1
+      "neg": 2
     },
     {
       "channel": "hn",
       "label": "Hacker News",
       "docs": 12,
-      "share": 38.7,
+      "share": 48,
       "pos": 3,
       "neu": 0,
       "neg": 9
@@ -181,7 +177,7 @@
       "channel": "lemmy",
       "label": "Lemmy",
       "docs": 2,
-      "share": 6.5,
+      "share": 8,
       "pos": 0,
       "neu": 0,
       "neg": 2
@@ -190,7 +186,7 @@
       "channel": "discourse",
       "label": "Discourse 포럼",
       "docs": 4,
-      "share": 12.9,
+      "share": 16,
       "pos": 3,
       "neu": 0,
       "neg": 1
@@ -198,11 +194,11 @@
   ],
   "timestamps": [
     {
-      "videoId": "6uq512IjKZs",
-      "channelName": "그냥가연",
-      "sec": 310,
+      "videoId": "RdeXUaGBgys",
+      "channelName": "주연 ZUYONI",
+      "sec": 716,
       "label": "단점 구간",
-      "url": "https://www.youtube.com/watch?v=6uq512IjKZs&t=310s"
+      "url": "https://www.youtube.com/watch?v=RdeXUaGBgys&t=716s"
     },
     {
       "videoId": "hpVlCLQdq-8",
@@ -212,32 +208,18 @@
       "url": "https://www.youtube.com/watch?v=hpVlCLQdq-8&t=909s"
     },
     {
-      "videoId": "g0_VQNYGbQM",
-      "channelName": "디에디트 THE EDIT",
-      "sec": 70,
+      "videoId": "yqiv52tT9Hk",
+      "channelName": "6 Months Later",
+      "sec": 787,
       "label": "단점 구간",
-      "url": "https://www.youtube.com/watch?v=g0_VQNYGbQM&t=70s"
+      "url": "https://www.youtube.com/watch?v=yqiv52tT9Hk&t=787s"
     },
     {
-      "videoId": "g0_VQNYGbQM",
-      "channelName": "디에디트 THE EDIT",
-      "sec": 143,
-      "label": "단점 구간",
-      "url": "https://www.youtube.com/watch?v=g0_VQNYGbQM&t=143s"
-    },
-    {
-      "videoId": "g0_VQNYGbQM",
-      "channelName": "디에디트 THE EDIT",
-      "sec": 220,
-      "label": "단점 구간",
-      "url": "https://www.youtube.com/watch?v=g0_VQNYGbQM&t=220s"
-    },
-    {
-      "videoId": "g0_VQNYGbQM",
-      "channelName": "디에디트 THE EDIT",
-      "sec": 489,
-      "label": "단점 구간",
-      "url": "https://www.youtube.com/watch?v=g0_VQNYGbQM&t=489s"
+      "videoId": "VsoxjZ5sSLY",
+      "channelName": "ITSub잇섭",
+      "sec": 873,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=VsoxjZ5sSLY&t=873s"
     },
     {
       "videoId": "hpVlCLQdq-8",
@@ -247,25 +229,39 @@
       "url": "https://www.youtube.com/watch?v=hpVlCLQdq-8&t=999s"
     },
     {
-      "videoId": "g0_VQNYGbQM",
-      "channelName": "디에디트 THE EDIT",
-      "sec": 835,
-      "label": "총평 구간",
-      "url": "https://www.youtube.com/watch?v=g0_VQNYGbQM&t=835s"
-    },
-    {
-      "videoId": "g0_VQNYGbQM",
-      "channelName": "디에디트 THE EDIT",
-      "sec": 1059,
-      "label": "총평 구간",
-      "url": "https://www.youtube.com/watch?v=g0_VQNYGbQM&t=1059s"
+      "videoId": "VsoxjZ5sSLY",
+      "channelName": "ITSub잇섭",
+      "sec": 437,
+      "label": "음질 구간",
+      "url": "https://www.youtube.com/watch?v=VsoxjZ5sSLY&t=437s"
     },
     {
       "videoId": "VsoxjZ5sSLY",
       "channelName": "ITSub잇섭",
-      "sec": 873,
-      "label": "총평 구간",
-      "url": "https://www.youtube.com/watch?v=VsoxjZ5sSLY&t=873s"
+      "sec": 590,
+      "label": "노이즈캔슬링 구간",
+      "url": "https://www.youtube.com/watch?v=VsoxjZ5sSLY&t=590s"
+    },
+    {
+      "videoId": "VsoxjZ5sSLY",
+      "channelName": "ITSub잇섭",
+      "sec": 787,
+      "label": "통화·마이크 구간",
+      "url": "https://www.youtube.com/watch?v=VsoxjZ5sSLY&t=787s"
+    },
+    {
+      "videoId": "hpVlCLQdq-8",
+      "channelName": "심플 Simple",
+      "sec": 416,
+      "label": "노이즈캔슬링 구간",
+      "url": "https://www.youtube.com/watch?v=hpVlCLQdq-8&t=416s"
+    },
+    {
+      "videoId": "hpVlCLQdq-8",
+      "channelName": "심플 Simple",
+      "sec": 640,
+      "label": "착용감 구간",
+      "url": "https://www.youtube.com/watch?v=hpVlCLQdq-8&t=640s"
     }
   ],
   "testimonies": [
@@ -281,20 +277,20 @@
         "해외",
         "장기 실사용"
       ],
-      "text": "해외 포럼 실사용 글 4건에서는 음질에 대한 만족을 분명히 드러냈다고 했어요.",
-      "mentionCount": 4,
+      "text": "해외 포럼 실사용 글 6건에서는 음질 부분이 가장 만족스러웠다고 했어요.",
+      "mentionCount": 6,
       "sources": [
         {
-          "url": "https://piefed.social/c/cassettefuturism@lemmy.world/p/2531561/nothing-wireless-headphones-well-if-it-s-nothing-then-why-are-we-wasting-our-time-fredd",
-          "label": "piefed.social"
+          "url": "https://news.ycombinator.com/item?id=49642143",
+          "label": "news.ycombinator.com"
         },
         {
           "url": "https://news.ycombinator.com/item?id=47415893",
           "label": "news.ycombinator.com"
         },
         {
-          "url": "https://www.elektronauts.com/t/headphone-recommendations/14462/317",
-          "label": "www.elektronauts.com"
+          "url": "https://piefed.social/c/cassettefuturism@lemmy.world/p/2531561/nothing-wireless-headphones-well-if-it-s-nothing-then-why-are-we-wasting-our-time-fredd",
+          "label": "piefed.social"
         }
       ]
     },
@@ -328,35 +324,6 @@
     },
     {
       "id": "t3",
-      "axis": "sound",
-      "axisLabel": "음질",
-      "polarity": -1,
-      "medium": "text",
-      "region": "global",
-      "context": [
-        "실사용 글",
-        "해외",
-        "장기 실사용"
-      ],
-      "text": "해외 포럼 실사용 글 3건에서는 음질만큼은 기대보다 부족했다고 했어요.",
-      "mentionCount": 3,
-      "sources": [
-        {
-          "url": "https://piefed.social/c/cassettefuturism@lemmy.world/p/2531561/nothing-wireless-headphones-well-if-it-s-nothing-then-why-are-we-wasting-our-time-fredd",
-          "label": "piefed.social"
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=47520430",
-          "label": "news.ycombinator.com"
-        },
-        {
-          "url": "https://sh.itjust.works/comment/6709756",
-          "label": "sh.itjust.works"
-        }
-      ]
-    },
-    {
-      "id": "t4",
       "axis": "comfort",
       "axisLabel": "착용감",
       "polarity": -1,
@@ -384,29 +351,36 @@
       ]
     },
     {
-      "id": "t5",
-      "axis": "durability",
-      "axisLabel": "내구성·AS",
+      "id": "t4",
+      "axis": "sound",
+      "axisLabel": "음질",
       "polarity": -1,
       "medium": "text",
-      "region": "kr",
+      "region": "global",
       "context": [
         "실사용 글",
-        "국내",
-        "1년 사용",
+        "해외",
         "장기 실사용"
       ],
-      "text": "국내 블로그 실사용 글 1건에서는 1년 정도 사용한 뒤 내구성·AS 면에서 수리·교환 경험이 두드러졌다고 했어요.",
-      "mentionCount": 1,
+      "text": "해외 포럼 실사용 글 3건에서는 음질만큼은 기대보다 부족했다고 했어요.",
+      "mentionCount": 3,
       "sources": [
         {
-          "url": "https://blog.naver.com/omoolen/224352438886",
-          "label": "blog.naver.com"
+          "url": "https://news.ycombinator.com/item?id=47520430",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://piefed.social/c/cassettefuturism@lemmy.world/p/2531561/nothing-wireless-headphones-well-if-it-s-nothing-then-why-are-we-wasting-our-time-fredd",
+          "label": "piefed.social"
+        },
+        {
+          "url": "https://sh.itjust.works/comment/6709756",
+          "label": "sh.itjust.works"
         }
       ]
     },
     {
-      "id": "t6",
+      "id": "t5",
       "axis": "battery",
       "axisLabel": "배터리",
       "polarity": -1,
@@ -431,7 +405,48 @@
       ]
     },
     {
+      "id": "t6",
+      "axis": "anc",
+      "axisLabel": "노이즈캔슬링",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외",
+        "주변음 모드"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 노이즈캔슬링 중에서도 주변음 모드 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=yqiv52tT9Hk&t=948s",
+          "label": "YouTube · 6 Months Later"
+        }
+      ]
+    },
+    {
       "id": "t7",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 수리·교환 경험이 내구성·AS 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=yqiv52tT9Hk&t=905s",
+          "label": "YouTube · 6 Months Later"
+        }
+      ]
+    },
+    {
+      "id": "t8",
       "axis": "durability",
       "axisLabel": "내구성·AS",
       "polarity": -1,
@@ -453,7 +468,27 @@
       ]
     },
     {
-      "id": "t8",
+      "id": "t9",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 짧은 사용시간이 배터리 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=yqiv52tT9Hk&t=802s",
+          "label": "YouTube · 6 Months Later"
+        }
+      ]
+    },
+    {
+      "id": "t10",
       "axis": "anc",
       "axisLabel": "노이즈캔슬링",
       "polarity": -1,
@@ -474,7 +509,48 @@
       ]
     },
     {
-      "id": "t9",
+      "id": "t11",
+      "axis": "comfort",
+      "axisLabel": "착용감",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외",
+        "귀 안쪽 열감"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 착용감 면에서 열감·땀이 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=yqiv52tT9Hk&t=884s",
+          "label": "YouTube · 6 Months Later"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "axis": "sound",
+      "axisLabel": "음질",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 음질만큼은 흠잡을 데가 없었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=yqiv52tT9Hk&t=841s",
+          "label": "YouTube · 6 Months Later"
+        }
+      ]
+    },
+    {
+      "id": "t13",
       "axis": "anc",
       "axisLabel": "노이즈캔슬링",
       "polarity": 1,
@@ -498,7 +574,7 @@
       ]
     },
     {
-      "id": "t10",
+      "id": "t14",
       "axis": "battery",
       "axisLabel": "배터리",
       "polarity": -1,
@@ -517,88 +593,6 @@
           "label": "piefed.social"
         }
       ]
-    },
-    {
-      "id": "t11",
-      "axis": "mic",
-      "axisLabel": "통화·마이크",
-      "polarity": 1,
-      "medium": "video",
-      "region": "global",
-      "context": [
-        "영상 리뷰",
-        "해외"
-      ],
-      "text": "해외 유튜브 리뷰 1편에서는 통화·마이크에 대한 만족을 분명히 드러냈다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=Gvvo6vUpJRc&t=396s",
-          "label": "YouTube · Marques Brownlee"
-        }
-      ]
-    },
-    {
-      "id": "t12",
-      "axis": "sound",
-      "axisLabel": "음질",
-      "polarity": 1,
-      "medium": "video",
-      "region": "global",
-      "context": [
-        "영상 리뷰",
-        "해외",
-        "고음"
-      ],
-      "text": "해외 유튜브 리뷰 1편에서는 고음을 음질의 장점으로 꼽았다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=Gvvo6vUpJRc&t=839s",
-          "label": "YouTube · Marques Brownlee"
-        }
-      ]
-    },
-    {
-      "id": "t13",
-      "axis": "comfort",
-      "axisLabel": "착용감",
-      "polarity": -1,
-      "medium": "video",
-      "region": "global",
-      "context": [
-        "영상 리뷰",
-        "해외"
-      ],
-      "text": "해외 유튜브 리뷰 1편에서는 무게 부담이 착용감 평가를 끌어내렸다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=Gvvo6vUpJRc&t=884s",
-          "label": "YouTube · Marques Brownlee"
-        }
-      ]
-    },
-    {
-      "id": "t14",
-      "axis": "anc",
-      "axisLabel": "노이즈캔슬링",
-      "polarity": -1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용"
-      ],
-      "text": "국내 블로그 실사용 글 1건에서는 노이즈캔슬링 면에서 수리·교환 경험이 거슬렸다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/ty-papa/224242913904",
-          "label": "blog.naver.com"
-        }
-      ]
     }
   ],
   "runs": [
@@ -606,12 +600,12 @@
       "channel": "naver",
       "ok": true,
       "ms": 2,
-      "docs": 17
+      "docs": 16
     },
     {
       "channel": "youtube",
       "ok": true,
-      "ms": 1405,
+      "ms": 1628,
       "docs": 16
     },
     {

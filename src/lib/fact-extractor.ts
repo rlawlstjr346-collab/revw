@@ -1,5 +1,5 @@
 /** bump when lexicons change so cached fact records are re-derived */
-export const EXTRACTOR_VERSION = 3;
+export const EXTRACTOR_VERSION = 4;
 
 import type { AxisDef, Mention, Medium, Polarity } from "./types";
 
@@ -111,6 +111,8 @@ export function keyHit(lower: string, k: string): boolean {
 export interface ExtractCtx {
   medium: Medium;
   longTerm?: boolean;
+  /** document came from a defect-seeking query ("1년 후기 단점"): generic gripes are down-weighted */
+  defectQuery?: boolean;
   sponsored?: boolean;
   tSec?: number;
   inConsChapter?: boolean;
@@ -132,8 +134,12 @@ export function extractMentions(text: string, axes: AxisDef[], ctx: ExtractCtx):
     if (ctx.medium === "video") {
       if (ctx.inConsChapter || CONS_MARK.test(s)) w *= 1.5;
       if (ctx.sponsored) w *= 0.85;
-    } else if (ctx.longTerm || LONG_TERM.test(s)) {
-      w *= 1.65;
+    } else {
+      // long-term weight lands only on the concrete issue the sentence names, never on every axis of the post
+      const specific = pol.term !== "아쉬움" && pol.term !== "만족도";
+      if (specific && LONG_TERM.test(s)) w *= 1.65;
+      else if (specific && pol.p === -1 && ctx.longTerm) w *= 1.25;
+      if (ctx.defectQuery && pol.p === -1 && !specific) w *= 0.5;
     }
     const part = axis.parts.find(([, ...m]) => m.some((k) => keyHit(lower, k)))?.[0];
     const hrs = axis.key === "battery" ? s.match(/(\d{1,3})\s*(?:시간|hours?|hrs?)\b/i) : null;

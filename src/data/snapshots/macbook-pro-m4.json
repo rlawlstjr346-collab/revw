@@ -46,17 +46,17 @@
       "label": "내구성·AS"
     }
   ],
-  "harvestedAt": "2026-12-15T03:40:01.278Z",
-  "durationMs": 752,
+  "harvestedAt": "2026-12-15T04:08:25.643Z",
+  "durationMs": 9591,
   "counts": {
     "videos": 2,
     "textDocs": 30,
-    "totalMentions": 65,
+    "totalMentions": 56,
     "byChannel": {
       "naver": 16,
       "youtube": 16,
       "hn": 43,
-      "lemmy": 22,
+      "lemmy": 23,
       "discourse": 6
     }
   },
@@ -64,86 +64,84 @@
     {
       "key": "performance",
       "label": "성능",
-      "videoScore": 70,
-      "textScore": 55,
+      "videoScore": 81,
+      "textScore": 66,
       "delta": 15,
-      "videoN": 7,
-      "textN": 23
+      "videoN": 6,
+      "textN": 22
     },
     {
       "key": "thermals",
       "label": "발열·소음",
-      "videoScore": 69,
-      "textScore": 42,
-      "delta": 27,
-      "videoN": 2,
-      "textN": 4
+      "videoScore": 82,
+      "textScore": 60,
+      "delta": 22,
+      "videoN": 0,
+      "textN": 5
     },
     {
       "key": "battery",
       "label": "배터리",
-      "videoScore": 76,
-      "textScore": 53,
-      "delta": 23,
+      "videoScore": 82,
+      "textScore": 73,
+      "delta": 9,
       "videoN": 0,
-      "textN": 4
+      "textN": 5
     },
     {
       "key": "display",
       "label": "디스플레이",
-      "videoScore": 90,
-      "textScore": 51,
-      "delta": 39,
-      "videoN": 7,
-      "textN": 3
+      "videoScore": 87,
+      "textScore": 67,
+      "delta": 20,
+      "videoN": 3,
+      "textN": 4
     },
     {
       "key": "input",
       "label": "키보드·트랙패드",
-      "videoScore": 76,
-      "textScore": 51,
-      "delta": 25,
+      "videoScore": 82,
+      "textScore": 69,
+      "delta": 13,
       "videoN": 0,
       "textN": 3
     },
     {
       "key": "durability",
       "label": "내구성·AS",
-      "videoScore": 82,
-      "textScore": 24,
-      "delta": 58,
+      "videoScore": 86,
+      "textScore": 55,
+      "delta": 31,
       "videoN": 2,
-      "textN": 10
+      "textN": 6
     }
   ],
-  "videoComposite": 79,
-  "textComposite": 47,
-  "compositeGapScore": 30,
+  "videoComposite": 84,
+  "textComposite": 65,
+  "compositeGapScore": 20,
   "maxGapAxis": {
     "key": "durability",
     "label": "내구성·AS",
-    "videoScore": 82,
-    "textScore": 24,
-    "delta": 58,
+    "videoScore": 86,
+    "textScore": 55,
+    "delta": 31,
     "videoN": 2,
-    "textN": 10
+    "textN": 6
   },
   "badges": [
     "HYPE_GAP"
   ],
-  "verdict": "영상 리뷰는 내구성·AS를 82점으로 보지만 실사용 글은 24점에 그쳐, 이 축에서 58pt 과대평가가 가장 커요.",
+  "verdict": "영상 리뷰는 내구성·AS를 86점으로 보지만 실사용 글은 55점에 그쳐, 이 축에서 31pt 과대평가가 가장 커요.",
   "regional": {
-    "krScore": 51,
-    "globalScore": 47,
-    "diff": 4,
-    "krN": 15,
-    "globalN": 50,
-    "cause": "국내외 평가가 거의 같아요",
+    "krScore": 69,
+    "globalScore": 63,
+    "diff": 6,
+    "krN": 5,
+    "globalN": 51,
+    "cause": "해외가 배터리를 더 박하게 봐요",
     "krComplaints": [
-      "수리·교환 경험",
-      "고장",
-      "가격 부담",
-      "발열"
+      "발열",
+      "반응 지연"
     ],
     "globalComplaints": [
       "반응 지연",
@@ -156,10 +154,10 @@
     {
       "channel": "naver",
       "label": "네이버 블로그",
-      "docs": 5,
-      "share": 15.6,
+      "docs": 4,
+      "share": 12.5,
       "pos": 1,
-      "neu": 1,
+      "neu": 0,
       "neg": 3
     },
     {
@@ -183,9 +181,9 @@
     {
       "channel": "lemmy",
       "label": "Lemmy",
-      "docs": 11,
-      "share": 34.4,
-      "pos": 4,
+      "docs": 12,
+      "share": 37.5,
+      "pos": 5,
       "neu": 0,
       "neg": 7
     },
@@ -201,11 +199,18 @@
   ],
   "timestamps": [
     {
-      "videoId": "ZICbCFTWeTM",
-      "channelName": "ITSub잇섭",
-      "sec": 687,
+      "videoId": "NcmDAl0xBwg",
+      "channelName": "UNDERkg",
+      "sec": 462,
       "label": "총평 구간",
-      "url": "https://www.youtube.com/watch?v=ZICbCFTWeTM&t=687s"
+      "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg&t=462s"
+    },
+    {
+      "videoId": "NcmDAl0xBwg",
+      "channelName": "UNDERkg",
+      "sec": 631,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg&t=631s"
     },
     {
       "videoId": "BM6gi43_fcU",
@@ -215,11 +220,39 @@
       "url": "https://www.youtube.com/watch?v=BM6gi43_fcU&t=170s"
     },
     {
-      "videoId": "ZICbCFTWeTM",
-      "channelName": "ITSub잇섭",
-      "sec": 420,
+      "videoId": "NcmDAl0xBwg",
+      "channelName": "UNDERkg",
+      "sec": 347,
       "label": "성능 구간",
-      "url": "https://www.youtube.com/watch?v=ZICbCFTWeTM&t=420s"
+      "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg&t=347s"
+    },
+    {
+      "videoId": "NcmDAl0xBwg",
+      "channelName": "UNDERkg",
+      "sec": 491,
+      "label": "성능 구간",
+      "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg&t=491s"
+    },
+    {
+      "videoId": "NcmDAl0xBwg",
+      "channelName": "UNDERkg",
+      "sec": 524,
+      "label": "성능 구간",
+      "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg&t=524s"
+    },
+    {
+      "videoId": "NcmDAl0xBwg",
+      "channelName": "UNDERkg",
+      "sec": 556,
+      "label": "성능 구간",
+      "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg&t=556s"
+    },
+    {
+      "videoId": "NcmDAl0xBwg",
+      "channelName": "UNDERkg",
+      "sec": 601,
+      "label": "디스플레이 구간",
+      "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg&t=601s"
     },
     {
       "videoId": "a8Szdrnq0YM",
@@ -234,13 +267,6 @@
       "sec": 552,
       "label": "발열·소음 구간",
       "url": "https://www.youtube.com/watch?v=a8Szdrnq0YM&t=552s"
-    },
-    {
-      "videoId": "a8Szdrnq0YM",
-      "channelName": "Brandon Butch",
-      "sec": 599,
-      "label": "배터리 구간",
-      "url": "https://www.youtube.com/watch?v=a8Szdrnq0YM&t=599s"
     }
   ],
   "testimonies": [
@@ -255,8 +281,8 @@
         "실사용 글",
         "해외"
       ],
-      "text": "해외 포럼 실사용 글 6건에서는 성능에서 빠른 속도를 분명한 장점으로 느꼈다고 했어요.",
-      "mentionCount": 6,
+      "text": "해외 포럼 실사용 글 7건에서는 빠른 속도가 성능 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 7,
       "sources": [
         {
           "url": "https://news.ycombinator.com/item?id=49815221",
@@ -332,51 +358,73 @@
     },
     {
       "id": "t4",
-      "axis": "durability",
-      "axisLabel": "내구성·AS",
+      "axis": "thermals",
+      "axisLabel": "발열·소음",
       "polarity": -1,
       "medium": "text",
       "region": "kr",
       "context": [
         "실사용 글",
         "국내",
+        "3년 사용",
         "장기 실사용"
       ],
-      "text": "국내 블로그 실사용 글 2건에서는 고장이 내구성·AS 평가를 끌어내렸다고 했어요.",
-      "mentionCount": 2,
+      "text": "국내 블로그 실사용 글 1건에서는 3년 정도 사용한 뒤 발열이 두드러졌다고 했어요.",
+      "mentionCount": 1,
       "sources": [
         {
-          "url": "https://blog.naver.com/repairshopmrjobs/224127533800",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/cutiedahee/223934965632",
+          "url": "https://blog.naver.com/secretdiary88/224491466455",
           "label": "blog.naver.com"
         }
       ]
     },
     {
       "id": "t5",
-      "axis": "display",
-      "axisLabel": "디스플레이",
+      "axis": "battery",
+      "axisLabel": "배터리",
       "polarity": 1,
-      "medium": "video",
-      "region": "kr",
+      "medium": "text",
+      "region": "global",
       "context": [
-        "영상 리뷰",
-        "국내"
+        "실사용 글",
+        "해외"
       ],
-      "text": "국내 유튜브 리뷰 1편에서는 디스플레이 부분이 가장 만족스러웠다고 했어요.",
-      "mentionCount": 1,
+      "text": "해외 포럼 실사용 글 2건에서는 배터리에 대한 만족을 분명히 드러냈다고 했어요.",
+      "mentionCount": 2,
       "sources": [
         {
-          "url": "https://www.youtube.com/watch?v=BM6gi43_fcU&t=224s",
-          "label": "YouTube · 힉스 HICS"
+          "url": "https://ibbit.at/post/216408",
+          "label": "ibbit.at"
+        },
+        {
+          "url": "https://forum.level1techs.com/t/minimum-charging-voltage-for-macbook-pro/220073/1",
+          "label": "forum.level1techs.com"
         }
       ]
     },
     {
       "id": "t6",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "10년 사용"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 10년 정도 사용한 뒤 내구성·AS 면에서 고장이 두드러졌다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://piefed.world/comment/6476754",
+          "label": "piefed.world"
+        }
+      ]
+    },
+    {
+      "id": "t7",
       "axis": "thermals",
       "axisLabel": "발열·소음",
       "polarity": -1,
@@ -397,7 +445,27 @@
       ]
     },
     {
-      "id": "t7",
+      "id": "t8",
+      "axis": "display",
+      "axisLabel": "디스플레이",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 가격 대비 가치가 디스플레이 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=NcmDAl0xBwg",
+          "label": "YouTube · UNDERkg"
+        }
+      ]
+    },
+    {
+      "id": "t9",
       "axis": "battery",
       "axisLabel": "배터리",
       "polarity": -1,
@@ -418,27 +486,7 @@
       ]
     },
     {
-      "id": "t8",
-      "axis": "battery",
-      "axisLabel": "배터리",
-      "polarity": 1,
-      "medium": "text",
-      "region": "global",
-      "context": [
-        "실사용 글",
-        "해외"
-      ],
-      "text": "해외 전문 포럼 글 1건에서는 배터리에서 휴대성을 분명한 장점으로 느꼈다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://forum.level1techs.com/t/minimum-charging-voltage-for-macbook-pro/220073/1",
-          "label": "forum.level1techs.com"
-        }
-      ]
-    },
-    {
-      "id": "t9",
+      "id": "t10",
       "axis": "display",
       "axisLabel": "디스플레이",
       "polarity": -1,
@@ -454,26 +502,6 @@
         {
           "url": "https://lemmy.ca/comment/16900550",
           "label": "lemmy.ca"
-        }
-      ]
-    },
-    {
-      "id": "t10",
-      "axis": "thermals",
-      "axisLabel": "발열·소음",
-      "polarity": -1,
-      "medium": "text",
-      "region": "global",
-      "context": [
-        "실사용 글",
-        "해외"
-      ],
-      "text": "해커뉴스 사용자 글 1건에서는 소음이 분명히 거슬렸다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://news.ycombinator.com/item?id=50216692",
-          "label": "news.ycombinator.com"
         }
       ]
     },
@@ -519,9 +547,37 @@
     },
     {
       "id": "t13",
-      "axis": "durability",
-      "axisLabel": "내구성·AS",
-      "polarity": -1,
+      "axis": "performance",
+      "axisLabel": "성능",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "해외 포럼 실사용 글 3건에서는 성능만큼은 흠잡을 데가 없었다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=46797821",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://ibbit.at/post/216408",
+          "label": "ibbit.at"
+        },
+        {
+          "url": "https://ibbit.at/post/116632",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": 1,
       "medium": "text",
       "region": "kr",
       "context": [
@@ -529,36 +585,12 @@
         "국내",
         "장기 실사용"
       ],
-      "text": "국내 블로그 실사용 글 2건에서는 내구성·AS 면에서 수리·교환 경험이 거슬렸다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/repairshopmrjobs/224127533800",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/sylphjm/224379871181",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t14",
-      "axis": "performance",
-      "axisLabel": "성능",
-      "polarity": 1,
-      "medium": "video",
-      "region": "global",
-      "context": [
-        "영상 리뷰",
-        "해외"
-      ],
-      "text": "해외 유튜브 리뷰 1편에서는 성능에서 빠른 속도를 분명한 장점으로 느꼈다고 했어요.",
+      "text": "국내 블로그 실사용 글 1건에서는 배터리에서 넉넉한 사용시간을 분명한 장점으로 느꼈다고 했어요.",
       "mentionCount": 1,
       "sources": [
         {
-          "url": "https://www.youtube.com/watch?v=9HQx5pgUoiY&t=133s",
-          "label": "YouTube · Marques Brownlee"
+          "url": "https://blog.naver.com/timeseller_/224514683499",
+          "label": "blog.naver.com"
         }
       ]
     }
@@ -567,13 +599,13 @@
     {
       "channel": "naver",
       "ok": true,
-      "ms": 2,
+      "ms": 1,
       "docs": 16
     },
     {
       "channel": "youtube",
       "ok": true,
-      "ms": 751,
+      "ms": 9589,
       "docs": 16
     },
     {
@@ -585,13 +617,13 @@
     {
       "channel": "lemmy",
       "ok": true,
-      "ms": 0,
-      "docs": 22
+      "ms": 1,
+      "docs": 23
     },
     {
       "channel": "discourse",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "docs": 6
     }
   ]

@@ -11,7 +11,7 @@ export const stripTags = (s: string) => decode(s.replace(/<[^>]+>/g, " ")).repla
 const POST_URL = /^https:\/\/(?:m\.)?(?:blog|cafe)\.naver\.com\/[A-Za-z0-9_-]+\/\d{5,}$/;
 
 /** Parse Naver blog-tab HTML → per-post fact records (text exists only inside this function). */
-export function parseNaverBlog(html: string, device: ResolvedDevice, axes: AxisDef[]): HarvestDoc[] {
+export function parseNaverBlog(html: string, device: ResolvedDevice, axes: AxisDef[], defectQuery = false): HarvestDoc[] {
   const byUrl = new Map<string, string[]>();
   for (const m of html.matchAll(/<a\s([^>]*?)>([\s\S]*?)<\/a>/g)) {
     const attrs = m[1];
@@ -37,20 +37,25 @@ export function parseNaverBlog(html: string, device: ResolvedDevice, axes: AxisD
       url,
       sourceLabel: new URL(url).host,
       longTerm,
-      mentions: extractMentions(text, axes, { medium: "text", longTerm }),
+      mentions: extractMentions(text, axes, { medium: "text", longTerm, defectQuery }),
     });
   }
   return docs;
 }
 
 export async function harvestNaver(device: ResolvedDevice, axes: AxisDef[]): Promise<HarvestDoc[]> {
-  const queries = [`${device.queryKo} 실사용 단점`, `${device.queryKo} 장단점 후기`, `${device.queryKo} 고질병 1년`];
+  // balanced sample: two neutral usage queries + one long-term verification query
+  const queries: [string, boolean][] = [
+    [`${device.queryKo} 실사용 후기`, false],
+    [`${device.queryKo} 장단점 사용기`, false],
+    [`${device.queryKo} 1년 후기 단점`, true],
+  ];
   const settled = await Promise.allSettled(
-    queries.map((q) =>
+    queries.map(([q, defect]) =>
       fetchDerived(
         `https://search.naver.com/search.naver?where=blog&query=${encodeURIComponent(q)}`,
         `naver:v${EXTRACTOR_VERSION}:${device.domain}:${device.matchGroups.flat().join(",")}`,
-        (html) => parseNaverBlog(html, device, axes),
+        (html) => parseNaverBlog(html, device, axes, defect),
         { timeoutMs: 4200, freshMs: 12 * 3600 * 1000 },
       ),
     ),

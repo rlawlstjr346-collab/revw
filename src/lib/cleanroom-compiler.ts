@@ -20,9 +20,17 @@ export const MIN_VALID_DOCS = 3;
 export const GAP_ALERT = 15;
 /** pseudo-count m: 1–2 mentions move a score only modestly; a sustained pile of complaints still drags it far */
 export const ALPHA = 5;
-/** shrinkage target band for a medium's baseline sentiment (62–76) */
-export const PRIOR_MIN = 0.62;
-export const PRIOR_MAX = 0.76;
+/**
+ * Consumer-scale neutral priors (RTINGS / Consumer Reports feel): a product with no complaints on an axis
+ * sits near the medium's neutral baseline, and only repeated evidence pulls it away.
+ */
+export const PRIOR_VIDEO = 0.8;
+export const PRIOR_TEXT = 0.74;
+const PRIOR_MIXED = (PRIOR_VIDEO + PRIOR_TEXT) / 2;
+/** display scale: posterior P(satisfied) ∈ [0,1] maps linearly (monotone) onto 32–95 */
+export const SCORE_MIN = 32;
+export const SCORE_MAX = 95;
+const toScale = (p: number) => SCORE_MIN + (SCORE_MAX - SCORE_MIN) * p;
 
 export const CHANNEL_LABEL: Record<Channel, string> = {
   naver: "네이버 블로그",
@@ -59,14 +67,9 @@ function tally(ms: Mention[]): Tally {
 }
 /** Beta-binomial posterior mean with an empirical prior μ (pseudo-count α). */
 function bayes(t: Tally, mu: number): number {
-  return (100 * (t.pos + ALPHA * mu)) / (t.pos + t.neg + ALPHA);
+  return toScale((t.pos + ALPHA * mu) / (t.pos + t.neg + ALPHA));
 }
-/** device × medium baseline sentiment, held inside the 62–76 band so a thin axis is not dragged by the medium's mood */
-export function prior(ms: Mention[]): number {
-  const t = tally(ms);
-  const raw = (t.pos + 1) / (t.pos + t.neg + 2);
-  return Math.min(PRIOR_MAX, Math.max(PRIOR_MIN, raw));
-}
+
 
 type Flat = Mention & { doc: HarvestDoc };
 const flatten = (docs: HarvestDoc[]): Flat[] => docs.flatMap((d) => d.mentions.map((m) => ({ ...m, doc: d })));
@@ -78,7 +81,7 @@ function composite(scores: { s: number; n: number }[]): number {
 }
 
 function regionalScore(ms: Flat[]): number {
-  return round(bayes(tally(ms), prior(ms)));
+  return round(bayes(tally(ms), PRIOR_MIXED));
 }
 
 function topTerms(ms: Flat[], k: number): string[] {
@@ -177,11 +180,31 @@ export function composeSentence(o: {
   return `${head} ${clause}다고 했어요.`;
 }
 
+/** quality words that only make sense on certain axes ("색감의 휴대성" must not happen) */
+const TERM_AXES: Record<string, string[]> = {
+  휴대성: ["portability", "ergonomics", "build"],
+  "넉넉한 사용시간": ["battery"],
+  "짧은 사용시간": ["battery"],
+  "차음 성능": ["anc"],
+  정숙성: ["anc", "noise", "thermals", "feel"],
+  편안함: ["comfort", "ergonomics", "feel", "usability", "handling"],
+  선명함: ["image", "display", "sound", "brightness"],
+  "풍부한 표현력": ["sound", "image"],
+  "착용 압박": ["comfort", "ergonomics"],
+  "열감·땀": ["comfort", "thermals"],
+  "바람 소리 유입": ["anc", "mic"],
+};
+export function normTerm(term: string, axis: string, polarity: Polarity): string {
+  const ok = TERM_AXES[term];
+  if (!ok || ok.includes(axis)) return term;
+  return polarity === 1 ? "만족도" : "아쉬움";
+}
+
 function buildTestimonies(flat: Flat[], axisLabel: Record<string, string>): Testimony[] {
   type G = { key: string; axis: string; polarity: Polarity; medium: Medium; region: Region; term: string; items: Flat[] };
   const groups = new Map<string, G>();
   for (const m of flat) {
-    const term = m.term;
+    const term = normTerm(m.term, m.axis, m.polarity);
     const key = [m.axis, m.polarity, m.doc.medium, m.doc.region, term].join("|");
     const g = groups.get(key) ?? { key, axis: m.axis, polarity: m.polarity, medium: m.doc.medium, region: m.doc.region, term, items: [] };
     g.items.push(m);
@@ -255,17 +278,25 @@ function buildTestimonies(flat: Flat[], axisLabel: Record<string, string>): Test
 function verdictOf(max: AxisScore, vC: number, tC: number, scores: AxisScore[]): string {
   const absMax = Math.abs(max.delta);
   if (absMax < 8) return `영상 리뷰와 실사용 글이 6개 축 모두 ${absMax}pt 이내로 같은 결론을 내렸어요.`;
+  if (absMax < GAP_ALERT)
+    return `큰 엇갈림은 없어요. 가장 큰 차이도 ${max.label}에서 영상 ${max.videoScore} · 글 ${max.textScore}로 ${absMax}pt 수준이에요.`;
   if (max.delta > 0)
     return `영상 리뷰는 ${josa(max.label, "을/를")} ${max.videoScore}점으로 보지만 실사용 글은 ${max.textScore}점에 그쳐, 이 축에서 ${absMax}pt 과대평가가 가장 커요.`;
   const lifted = scores.filter((s) => s.delta < -8).length;
   return `실사용 글이 ${josa(max.label, "을/를")} 영상보다 ${absMax}pt 더 후하게 평가해요${lifted > 1 ? `. 영상이 덜 짚은 장점이 ${lifted}개 축에 걸쳐 있어요` : ""} (영상 ${vC} · 글 ${tC}).`;
 }
 
-function badgesOf(vC: number, tC: number, gap: number, regionDiff: number): Badge[] {
+/** a "verified" device: both sides high, composites agree, and no measured axis crosses the alert line */
+export const VERIFIED_MIN = 75;
+export function isVerified(vC: number, tC: number, maxMeasuredGap: number): boolean {
+  return vC >= VERIFIED_MIN && tC >= VERIFIED_MIN && Math.abs(vC - tC) < 8 && Math.abs(maxMeasuredGap) < GAP_ALERT;
+}
+
+export function badgesOf(vC: number, tC: number, gap: number, regionDiff: number, maxMeasuredGap: number): Badge[] {
   const b: Badge[] = [];
   if (vC >= tC && (vC - tC >= 8 || gap >= 18)) b.push("HYPE_GAP");
   if (tC - vC >= 8) b.push("SLEEPER_HIT");
-  if (vC >= 62 && tC >= 62 && Math.abs(vC - tC) < 8) b.push("VERIFIED_GEM");
+  if (isVerified(vC, tC, maxMeasuredGap)) b.push("VERIFIED_GEM");
   if (regionDiff <= -10) b.push("KR_PENALTY");
   return b;
 }
@@ -297,8 +328,8 @@ export function compile(bundle: HarvestBundle, durationMs: number): { snapshot?:
   const flat = flatten(valid);
   const vid = flat.filter((m) => m.doc.medium === "video");
   const txt = flat.filter((m) => m.doc.medium === "text");
-  const muV = prior(vid);
-  const muT = prior(txt);
+  const muV = PRIOR_VIDEO;
+  const muT = PRIOR_TEXT;
   const axisScores: AxisScore[] = axes.map((a) => {
     const v = tally(vid.filter((m) => m.axis === a.key));
     const t = tally(txt.filter((m) => m.axis === a.key));
@@ -386,7 +417,7 @@ export function compile(bundle: HarvestBundle, durationMs: number): { snapshot?:
     textComposite,
     compositeGapScore,
     maxGapAxis,
-    badges: badgesOf(videoComposite, textComposite, compositeGapScore, diff),
+    badges: badgesOf(videoComposite, textComposite, compositeGapScore, diff, maxGapAxis.delta),
     verdict: verdictOf(maxGapAxis, videoComposite, textComposite, axisScores),
     regional: {
       krScore,

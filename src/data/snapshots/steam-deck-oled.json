@@ -45,14 +45,14 @@
       "label": "내구성·AS"
     }
   ],
-  "harvestedAt": "2026-12-15T03:41:31.556Z",
-  "durationMs": 946,
+  "harvestedAt": "2026-12-15T04:10:00.438Z",
+  "durationMs": 938,
   "counts": {
-    "videos": 5,
-    "textDocs": 42,
-    "totalMentions": 93,
+    "videos": 7,
+    "textDocs": 39,
+    "totalMentions": 79,
     "byChannel": {
-      "naver": 18,
+      "naver": 17,
       "youtube": 16,
       "hn": 45,
       "lemmy": 29,
@@ -63,85 +63,83 @@
     {
       "key": "performance",
       "label": "성능",
-      "videoScore": 75,
-      "textScore": 71,
-      "delta": 4,
-      "videoN": 6,
-      "textN": 24
+      "videoScore": 67,
+      "textScore": 80,
+      "delta": -13,
+      "videoN": 14,
+      "textN": 20
     },
     {
       "key": "battery",
       "label": "배터리",
-      "videoScore": 65,
-      "textScore": 60,
-      "delta": 5,
+      "videoScore": 80,
+      "textScore": 72,
+      "delta": 8,
       "videoN": 3,
-      "textN": 5
+      "textN": 4
     },
     {
       "key": "display",
       "label": "디스플레이",
-      "videoScore": 60,
-      "textScore": 38,
-      "delta": 22,
-      "videoN": 12,
-      "textN": 25
+      "videoScore": 73,
+      "textScore": 59,
+      "delta": 14,
+      "videoN": 9,
+      "textN": 20
     },
     {
       "key": "thermals",
       "label": "발열·소음",
-      "videoScore": 52,
-      "textScore": 62,
-      "delta": -10,
-      "videoN": 1,
+      "videoScore": 82,
+      "textScore": 79,
+      "delta": 3,
+      "videoN": 0,
       "textN": 0
     },
     {
       "key": "ergonomics",
       "label": "휴대성·그립",
-      "videoScore": 79,
-      "textScore": 63,
-      "delta": 16,
-      "videoN": 4,
-      "textN": 5
+      "videoScore": 85,
+      "textScore": 72,
+      "delta": 13,
+      "videoN": 1,
+      "textN": 4
     },
     {
       "key": "durability",
       "label": "내구성·AS",
-      "videoScore": 42,
-      "textScore": 23,
-      "delta": 19,
+      "videoScore": 65,
+      "textScore": 67,
+      "delta": -2,
       "videoN": 3,
-      "textN": 5
+      "textN": 1
     }
   ],
-  "videoComposite": 64,
-  "textComposite": 53,
-  "compositeGapScore": 15,
+  "videoComposite": 71,
+  "textComposite": 70,
+  "compositeGapScore": 12,
   "maxGapAxis": {
     "key": "display",
     "label": "디스플레이",
-    "videoScore": 60,
-    "textScore": 38,
-    "delta": 22,
-    "videoN": 12,
-    "textN": 25
+    "videoScore": 73,
+    "textScore": 59,
+    "delta": 14,
+    "videoN": 9,
+    "textN": 20
   },
-  "badges": [
-    "HYPE_GAP"
-  ],
-  "verdict": "영상 리뷰는 디스플레이를 60점으로 보지만 실사용 글은 38점에 그쳐, 이 축에서 22pt 과대평가가 가장 커요.",
+  "badges": [],
+  "verdict": "큰 엇갈림은 없어요. 가장 큰 차이도 디스플레이에서 영상 73 · 글 59로 14pt 수준이에요.",
   "regional": {
-    "krScore": 55,
-    "globalScore": 51,
-    "diff": 4,
-    "krN": 41,
-    "globalN": 52,
-    "cause": "국내외 평가가 거의 같아요",
+    "krScore": 70,
+    "globalScore": 64,
+    "diff": 6,
+    "krN": 29,
+    "globalN": 50,
+    "cause": "해외가 휴대성·그립을 더 박하게 봐요",
     "krComplaints": [
-      "수리·교환 경험",
       "고사양 게임",
-      "발열",
+      "짧은 사용시간",
+      "수리·교환 경험",
       "반응 지연"
     ],
     "globalComplaints": [
@@ -155,26 +153,26 @@
     {
       "channel": "naver",
       "label": "네이버 블로그",
-      "docs": 15,
-      "share": 31.9,
-      "pos": 7,
-      "neu": 3,
-      "neg": 5
+      "docs": 12,
+      "share": 26.1,
+      "pos": 8,
+      "neu": 1,
+      "neg": 3
     },
     {
       "channel": "youtube",
       "label": "YouTube 리뷰",
-      "docs": 5,
-      "share": 10.6,
-      "pos": 4,
-      "neu": 0,
-      "neg": 1
+      "docs": 7,
+      "share": 15.2,
+      "pos": 3,
+      "neu": 1,
+      "neg": 3
     },
     {
       "channel": "hn",
       "label": "Hacker News",
       "docs": 10,
-      "share": 21.3,
+      "share": 21.7,
       "pos": 5,
       "neu": 0,
       "neg": 5
@@ -183,7 +181,7 @@
       "channel": "lemmy",
       "label": "Lemmy",
       "docs": 8,
-      "share": 17,
+      "share": 17.4,
       "pos": 4,
       "neu": 1,
       "neg": 3
@@ -192,13 +190,56 @@
       "channel": "discourse",
       "label": "Discourse 포럼",
       "docs": 9,
-      "share": 19.1,
+      "share": 19.6,
       "pos": 4,
       "neu": 1,
       "neg": 4
     }
   ],
-  "timestamps": [],
+  "timestamps": [
+    {
+      "videoId": "jvbcCiNJKvs",
+      "channelName": "GameDO",
+      "sec": 651,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=jvbcCiNJKvs&t=651s"
+    },
+    {
+      "videoId": "-YGddVeMhvA",
+      "channelName": "ITSub잇섭",
+      "sec": 765,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=-YGddVeMhvA&t=765s"
+    },
+    {
+      "videoId": "jvbcCiNJKvs",
+      "channelName": "GameDO",
+      "sec": 499,
+      "label": "성능 구간",
+      "url": "https://www.youtube.com/watch?v=jvbcCiNJKvs&t=499s"
+    },
+    {
+      "videoId": "-YGddVeMhvA",
+      "channelName": "ITSub잇섭",
+      "sec": 62,
+      "label": "디스플레이 구간",
+      "url": "https://www.youtube.com/watch?v=-YGddVeMhvA&t=62s"
+    },
+    {
+      "videoId": "-YGddVeMhvA",
+      "channelName": "ITSub잇섭",
+      "sec": 433,
+      "label": "성능 구간",
+      "url": "https://www.youtube.com/watch?v=-YGddVeMhvA&t=433s"
+    },
+    {
+      "videoId": "-YGddVeMhvA",
+      "channelName": "ITSub잇섭",
+      "sec": 543,
+      "label": "배터리 구간",
+      "url": "https://www.youtube.com/watch?v=-YGddVeMhvA&t=543s"
+    }
+  ],
   "testimonies": [
     {
       "id": "t1",
@@ -213,25 +254,54 @@
         "장기 실사용",
         "고사양 게임"
       ],
-      "text": "국내 블로그 실사용 글 4건에서는 고사양 게임의 휴대성을 장점으로 꼽았다고 했어요.",
-      "mentionCount": 4,
+      "text": "국내 블로그 실사용 글 7건에서는 성능 중에서도 고사양 게임 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 7,
       "sources": [
         {
-          "url": "https://blog.naver.com/coherent52388/224325244835",
+          "url": "https://blog.naver.com/ssedol2/224473083631",
           "label": "blog.naver.com"
         },
         {
-          "url": "https://blog.naver.com/tech_read_lab/224299306019",
+          "url": "https://blog.naver.com/gigi_pick_/224504997061",
           "label": "blog.naver.com"
         },
         {
-          "url": "https://blog.naver.com/sobipick/224418194209",
+          "url": "https://blog.naver.com/okshwwwww/224455768952",
           "label": "blog.naver.com"
         }
       ]
     },
     {
       "id": "t2",
+      "axis": "performance",
+      "axisLabel": "성능",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "고사양 게임"
+      ],
+      "text": "해외 포럼 실사용 글 6건에서는 성능 중에서도 고사양 게임 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 6,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=48311691",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=45903839",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=45340617",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t3",
       "axis": "display",
       "axisLabel": "디스플레이",
       "polarity": 1,
@@ -261,7 +331,7 @@
       ]
     },
     {
-      "id": "t3",
+      "id": "t4",
       "axis": "display",
       "axisLabel": "디스플레이",
       "polarity": -1,
@@ -289,103 +359,7 @@
       ]
     },
     {
-      "id": "t4",
-      "axis": "performance",
-      "axisLabel": "성능",
-      "polarity": 1,
-      "medium": "text",
-      "region": "global",
-      "context": [
-        "실사용 글",
-        "해외",
-        "프레임 유지"
-      ],
-      "text": "해외 포럼 실사용 글 4건에서는 프레임 유지를 성능의 장점으로 꼽았다고 했어요.",
-      "mentionCount": 4,
-      "sources": [
-        {
-          "url": "https://news.ycombinator.com/item?id=48311691",
-          "label": "news.ycombinator.com"
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=45340617",
-          "label": "news.ycombinator.com"
-        },
-        {
-          "url": "https://news.ycombinator.com/item?id=43148753",
-          "label": "news.ycombinator.com"
-        }
-      ]
-    },
-    {
       "id": "t5",
-      "axis": "durability",
-      "axisLabel": "내구성·AS",
-      "polarity": -1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용"
-      ],
-      "text": "국내 블로그 실사용 글 1건에서는 수리·교환 경험이 내구성·AS 평가를 끌어내렸다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/skydatarecovery/224463770737",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t6",
-      "axis": "ergonomics",
-      "axisLabel": "휴대성·그립",
-      "polarity": 1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용",
-        "무게 부담"
-      ],
-      "text": "국내 블로그 실사용 글 2건에서는 무게 부담을 휴대성·그립의 장점으로 꼽았다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/superpowerhome/224295804450",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/kyurl55/224137557936",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t7",
-      "axis": "ergonomics",
-      "axisLabel": "휴대성·그립",
-      "polarity": 1,
-      "medium": "video",
-      "region": "kr",
-      "context": [
-        "영상 리뷰",
-        "국내"
-      ],
-      "text": "국내 유튜브 리뷰 1편에서는 휴대성·그립만큼은 흠잡을 데가 없었다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=nd83u85BwJ4&t=84s",
-          "label": "YouTube · 라이브렉스 LiveREX"
-        }
-      ]
-    },
-    {
-      "id": "t8",
       "axis": "durability",
       "axisLabel": "내구성·AS",
       "polarity": -1,
@@ -406,121 +380,7 @@
       ]
     },
     {
-      "id": "t9",
-      "axis": "battery",
-      "axisLabel": "배터리",
-      "polarity": -1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "6개월 사용",
-        "장기 실사용"
-      ],
-      "text": "국내 블로그 실사용 글 1건에서는 6개월 정도 사용한 뒤 배터리 면에서 발열이 두드러졌다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/newtown_canvas/224473532086",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t10",
-      "axis": "battery",
-      "axisLabel": "배터리",
-      "polarity": 1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용"
-      ],
-      "text": "국내 블로그 실사용 글 1건에서는 편안함이 배터리 평가를 끌어올렸다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/whrvntk/224335247899",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t11",
-      "axis": "thermals",
-      "axisLabel": "발열·소음",
-      "polarity": -1,
-      "medium": "video",
-      "region": "kr",
-      "context": [
-        "영상 리뷰",
-        "국내"
-      ],
-      "text": "국내 유튜브 리뷰 1편에서는 발열이 분명히 거슬렸다고 했어요.",
-      "mentionCount": 1,
-      "sources": [
-        {
-          "url": "https://www.youtube.com/watch?v=nd83u85BwJ4&t=381s",
-          "label": "YouTube · 라이브렉스 LiveREX"
-        }
-      ]
-    },
-    {
-      "id": "t12",
-      "axis": "performance",
-      "axisLabel": "성능",
-      "polarity": 1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용",
-        "고사양 게임"
-      ],
-      "text": "국내 블로그 실사용 글 2건에서는 고사양 게임 쪽의 편안함이 기대 이상이었다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/whrvntk/224335247899",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/anisaver/224297287242",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t13",
-      "axis": "display",
-      "axisLabel": "디스플레이",
-      "polarity": -1,
-      "medium": "text",
-      "region": "kr",
-      "context": [
-        "실사용 글",
-        "국내",
-        "장기 실사용"
-      ],
-      "text": "국내 블로그 실사용 글 2건에서는 디스플레이 면에서 수리·교환 경험이 거슬렸다고 했어요.",
-      "mentionCount": 2,
-      "sources": [
-        {
-          "url": "https://blog.naver.com/gridanews/224396045374",
-          "label": "blog.naver.com"
-        },
-        {
-          "url": "https://blog.naver.com/skydatarecovery/224463770737",
-          "label": "blog.naver.com"
-        }
-      ]
-    },
-    {
-      "id": "t14",
+      "id": "t6",
       "axis": "ergonomics",
       "axisLabel": "휴대성·그립",
       "polarity": 1,
@@ -539,37 +399,208 @@
           "label": "news.ycombinator.com"
         }
       ]
+    },
+    {
+      "id": "t7",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "장기 실사용"
+      ],
+      "text": "해커뉴스 사용자 글 1건에서는 고장이 내구성·AS 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=42830281",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 배터리 면에서 고장이 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://lemmy.ca/post/70064124",
+          "label": "lemmy.ca"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 배터리에서 빠른 속도를 분명한 장점으로 느꼈다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://lemmy.world/comment/5185800",
+          "label": "lemmy.world"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "axis": "ergonomics",
+      "axisLabel": "휴대성·그립",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "해커뉴스 사용자 글 1건에서는 휴대성·그립 면에서 고장이 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=44313380",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "axis": "performance",
+      "axisLabel": "성능",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내",
+        "고사양 게임"
+      ],
+      "text": "국내 유튜브 리뷰 2편에서는 고사양 게임을 성능의 가장 아쉬운 지점으로 꼽았다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=-lrpKVe2GQk&t=430s",
+          "label": "YouTube · 게임백반"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=HwnJytjCAMQ",
+          "label": "YouTube · 진테크랩"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "axis": "display",
+      "axisLabel": "디스플레이",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외",
+        "HDR 밝기"
+      ],
+      "text": "해외 유튜브 리뷰 2편에서는 HDR 밝기를 디스플레이의 장점으로 꼽았다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=7FKJODmcdiM",
+          "label": "YouTube · Dave2D"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=uCVXqoVi6RE",
+          "label": "YouTube · Linus Tech Tips"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "axis": "ergonomics",
+      "axisLabel": "휴대성·그립",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 휴대성·그립만큼은 흠잡을 데가 없었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=-lrpKVe2GQk&t=123s",
+          "label": "YouTube · 게임백반"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 수리·교환 경험이 배터리 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=uCVXqoVi6RE&t=684s",
+          "label": "YouTube · Linus Tech Tips"
+        }
+      ]
     }
   ],
   "runs": [
     {
       "channel": "naver",
       "ok": true,
-      "ms": 2,
-      "docs": 18
+      "ms": 1,
+      "docs": 17
     },
     {
       "channel": "youtube",
       "ok": true,
-      "ms": 946,
+      "ms": 938,
       "docs": 16
     },
     {
       "channel": "hn",
       "ok": true,
-      "ms": 1,
+      "ms": 0,
       "docs": 45
     },
     {
       "channel": "lemmy",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "docs": 29
     },
     {
       "channel": "discourse",
       "ok": true,
-      "ms": 0,
+      "ms": 1,
       "docs": 20
     }
   ]
