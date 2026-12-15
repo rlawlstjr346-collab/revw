@@ -1,0 +1,552 @@
+{
+  "schemaVersion": 1,
+  "slug": "hhkb-professional",
+  "device": {
+    "canonicalNameKo": "해피해킹 HHKB",
+    "canonicalNameEn": "HHKB Professional",
+    "queryKo": "해피해킹 HHKB",
+    "queryEn": "HHKB Professional keyboard",
+    "slug": "hhkb-professional",
+    "domain": "peripherals",
+    "matchGroups": [
+      [
+        "hhkb",
+        "해피해킹",
+        "happyhacking"
+      ]
+    ],
+    "fromCatalog": true
+  },
+  "axes": [
+    {
+      "key": "feel",
+      "label": "타건·클릭감"
+    },
+    {
+      "key": "ergonomics",
+      "label": "인체공학"
+    },
+    {
+      "key": "connectivity",
+      "label": "연결성"
+    },
+    {
+      "key": "software",
+      "label": "소프트웨어"
+    },
+    {
+      "key": "build",
+      "label": "빌드품질"
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS"
+    }
+  ],
+  "harvestedAt": "2026-12-15T03:40:59.386Z",
+  "durationMs": 9004,
+  "counts": {
+    "videos": 1,
+    "textDocs": 16,
+    "totalMentions": 61,
+    "byChannel": {
+      "naver": 11,
+      "youtube": 8,
+      "hn": 17,
+      "lemmy": 3,
+      "discourse": 18
+    }
+  },
+  "axisScores": [
+    {
+      "key": "feel",
+      "label": "타건·클릭감",
+      "videoScore": 77,
+      "textScore": 67,
+      "delta": 10,
+      "videoN": 4,
+      "textN": 36
+    },
+    {
+      "key": "ergonomics",
+      "label": "인체공학",
+      "videoScore": 76,
+      "textScore": 62,
+      "delta": 14,
+      "videoN": 0,
+      "textN": 5
+    },
+    {
+      "key": "connectivity",
+      "label": "연결성",
+      "videoScore": 84,
+      "textScore": 74,
+      "delta": 10,
+      "videoN": 2,
+      "textN": 2
+    },
+    {
+      "key": "software",
+      "label": "소프트웨어",
+      "videoScore": 76,
+      "textScore": 65,
+      "delta": 11,
+      "videoN": 0,
+      "textN": 3
+    },
+    {
+      "key": "build",
+      "label": "빌드품질",
+      "videoScore": 76,
+      "textScore": 55,
+      "delta": 21,
+      "videoN": 0,
+      "textN": 8
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS",
+      "videoScore": 76,
+      "textScore": 53,
+      "delta": 23,
+      "videoN": 0,
+      "textN": 1
+    }
+  ],
+  "videoComposite": 79,
+  "textComposite": 65,
+  "compositeGapScore": 10,
+  "maxGapAxis": {
+    "key": "feel",
+    "label": "타건·클릭감",
+    "videoScore": 77,
+    "textScore": 67,
+    "delta": 10,
+    "videoN": 4,
+    "textN": 36
+  },
+  "badges": [
+    "HYPE_GAP"
+  ],
+  "verdict": "영상 리뷰는 타건·클릭감을 77점으로 보지만 실사용 글은 67점에 그쳐, 이 축에서 10pt 과대평가가 가장 커요.",
+  "regional": {
+    "krScore": 68,
+    "globalScore": 66,
+    "diff": 2,
+    "krN": 11,
+    "globalN": 50,
+    "cause": "국내외 평가가 거의 같아요",
+    "krComplaints": [
+      "소음",
+      "초기 불량",
+      "스위치"
+    ],
+    "globalComplaints": [
+      "스위치",
+      "가격 부담",
+      "고장",
+      "수리·교환 경험"
+    ]
+  },
+  "platforms": [
+    {
+      "channel": "naver",
+      "label": "네이버 블로그",
+      "docs": 4,
+      "share": 23.5,
+      "pos": 2,
+      "neu": 0,
+      "neg": 2
+    },
+    {
+      "channel": "youtube",
+      "label": "YouTube 리뷰",
+      "docs": 1,
+      "share": 5.9,
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    },
+    {
+      "channel": "hn",
+      "label": "Hacker News",
+      "docs": 8,
+      "share": 47.1,
+      "pos": 5,
+      "neu": 0,
+      "neg": 3
+    },
+    {
+      "channel": "lemmy",
+      "label": "Lemmy",
+      "docs": 3,
+      "share": 17.6,
+      "pos": 3,
+      "neu": 0,
+      "neg": 0
+    },
+    {
+      "channel": "discourse",
+      "label": "Discourse 포럼",
+      "docs": 1,
+      "share": 5.9,
+      "pos": 1,
+      "neu": 0,
+      "neg": 0
+    }
+  ],
+  "timestamps": [],
+  "testimonies": [
+    {
+      "id": "t1",
+      "axis": "feel",
+      "axisLabel": "타건·클릭감",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "스위치"
+      ],
+      "text": "해외 포럼 실사용 글 5건에서는 스위치를 타건·클릭감의 가장 아쉬운 지점으로 꼽았다고 했어요.",
+      "mentionCount": 5,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=1825056",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=4429115",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://ibbit.at/post/152472",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "axis": "feel",
+      "axisLabel": "타건·클릭감",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "스위치"
+      ],
+      "text": "해외 포럼 실사용 글 5건에서는 타건·클릭감 중에서도 스위치 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 5,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=26996492",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=19860004",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://ibbit.at/post/152472",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "해외 포럼 실사용 글 2건에서는 빌드품질에서 빠른 속도를 분명한 장점으로 느꼈다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=30720059",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://ibbit.at/post/122874",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "axis": "connectivity",
+      "axisLabel": "연결성",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내",
+        "블루투스 연결"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 블루투스 연결을 연결성의 장점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=I2VYICCV2uU&t=536s",
+          "label": "YouTube · 테크박스_Tech Box"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "axis": "software",
+      "axisLabel": "소프트웨어",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 소프트웨어에서 빠른 속도를 분명한 장점으로 느꼈다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/122824",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 2건에서는 빌드품질 부분이 가장 아쉬웠다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/152472",
+          "label": "ibbit.at"
+        },
+        {
+          "url": "https://ibbit.at/post/122824",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "axis": "connectivity",
+      "axisLabel": "연결성",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "블루투스 연결"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 블루투스 연결 쪽의 휴대성이 기대 이상이었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/152472",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "axis": "ergonomics",
+      "axisLabel": "인체공학",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "배열"
+      ],
+      "text": "해커뉴스 사용자 글 1건에서는 배열 쪽에서 고장이 반복해서 신경 쓰였다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=26996500",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "axis": "ergonomics",
+      "axisLabel": "인체공학",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "배열"
+      ],
+      "text": "해커뉴스 사용자 글 1건에서는 배열의 편안함을 장점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=26996500",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 내구성·AS 면에서 초기 불량이 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/seosworkshop/224291689592",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "axis": "software",
+      "axisLabel": "소프트웨어",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 소프트웨어에 대한 아쉬움을 분명히 짚었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/152472",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "axis": "feel",
+      "axisLabel": "타건·클릭감",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "스위치"
+      ],
+      "text": "레미 커뮤니티 글 3건에서는 스위치의 빠른 속도를 장점으로 꼽았다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/152472",
+          "label": "ibbit.at"
+        },
+        {
+          "url": "https://ibbit.at/post/122874",
+          "label": "ibbit.at"
+        },
+        {
+          "url": "https://ibbit.at/post/122824",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 빌드품질 면에서 가격 부담이 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/122824",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "axis": "connectivity",
+      "axisLabel": "연결성",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 빠른 속도가 연결성 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/122824",
+          "label": "ibbit.at"
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "channel": "naver",
+      "ok": true,
+      "ms": 2,
+      "docs": 11
+    },
+    {
+      "channel": "youtube",
+      "ok": true,
+      "ms": 9003,
+      "docs": 8
+    },
+    {
+      "channel": "hn",
+      "ok": true,
+      "ms": 1,
+      "docs": 17
+    },
+    {
+      "channel": "lemmy",
+      "ok": true,
+      "ms": 1,
+      "docs": 3
+    },
+    {
+      "channel": "discourse",
+      "ok": true,
+      "ms": 1,
+      "docs": 18
+    }
+  ]
+}

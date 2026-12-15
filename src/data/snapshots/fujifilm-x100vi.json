@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 1,
+  "slug": "fujifilm-x100vi",
+  "device": {
+    "canonicalNameKo": "후지필름 X100VI",
+    "canonicalNameEn": "Fujifilm X100VI",
+    "queryKo": "후지필름 X100VI",
+    "queryEn": "Fujifilm X100VI",
+    "slug": "fujifilm-x100vi",
+    "domain": "camera",
+    "matchGroups": [
+      [
+        "x100vi",
+        "x100v6"
+      ]
+    ],
+    "fromCatalog": true
+  },
+  "axes": [
+    {
+      "key": "image",
+      "label": "화질"
+    },
+    {
+      "key": "af",
+      "label": "AF·반응속도"
+    },
+    {
+      "key": "portability",
+      "label": "휴대성"
+    },
+    {
+      "key": "battery",
+      "label": "배터리"
+    },
+    {
+      "key": "handling",
+      "label": "조작성"
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS"
+    }
+  ],
+  "harvestedAt": "2026-12-15T03:41:34.557Z",
+  "durationMs": 796,
+  "counts": {
+    "videos": 2,
+    "textDocs": 23,
+    "totalMentions": 32,
+    "byChannel": {
+      "naver": 24,
+      "youtube": 8,
+      "hn": 20,
+      "lemmy": 7,
+      "discourse": 6
+    }
+  },
+  "axisScores": [
+    {
+      "key": "image",
+      "label": "화질",
+      "videoScore": 68,
+      "textScore": 69,
+      "delta": -1,
+      "videoN": 1,
+      "textN": 11
+    },
+    {
+      "key": "af",
+      "label": "AF·반응속도",
+      "videoScore": 52,
+      "textScore": 63,
+      "delta": -11,
+      "videoN": 1,
+      "textN": 1
+    },
+    {
+      "key": "portability",
+      "label": "휴대성",
+      "videoScore": 71,
+      "textScore": 93,
+      "delta": -22,
+      "videoN": 1,
+      "textN": 11
+    },
+    {
+      "key": "battery",
+      "label": "배터리",
+      "videoScore": 62,
+      "textScore": 76,
+      "delta": -14,
+      "videoN": 0,
+      "textN": 0
+    },
+    {
+      "key": "handling",
+      "label": "조작성",
+      "videoScore": 31,
+      "textScore": 82,
+      "delta": -51,
+      "videoN": 4,
+      "textN": 1
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS",
+      "videoScore": 62,
+      "textScore": 80,
+      "delta": -18,
+      "videoN": 0,
+      "textN": 1
+    }
+  ],
+  "videoComposite": 45,
+  "textComposite": 80,
+  "compositeGapScore": 21,
+  "maxGapAxis": {
+    "key": "handling",
+    "label": "조작성",
+    "videoScore": 31,
+    "textScore": 82,
+    "delta": -51,
+    "videoN": 4,
+    "textN": 1
+  },
+  "badges": [
+    "SLEEPER_HIT",
+    "KR_PENALTY"
+  ],
+  "verdict": "실사용 글이 조작성을 영상보다 51pt 더 후하게 평가해요. 영상이 덜 짚은 장점이 5개 축에 걸쳐 있어요 (영상 45 · 글 80).",
+  "regional": {
+    "krScore": 60,
+    "globalScore": 79,
+    "diff": -19,
+    "krN": 17,
+    "globalN": 15,
+    "cause": "국내가 화질을 더 박하게 봐요",
+    "krComplaints": [
+      "반응 지연",
+      "뷰파인더",
+      "그립",
+      "잡음"
+    ],
+    "globalComplaints": [
+      "먼지 유입",
+      "소음",
+      "가격 부담"
+    ]
+  },
+  "platforms": [
+    {
+      "channel": "naver",
+      "label": "네이버 블로그",
+      "docs": 10,
+      "share": 40,
+      "pos": 8,
+      "neu": 0,
+      "neg": 2
+    },
+    {
+      "channel": "youtube",
+      "label": "YouTube 리뷰",
+      "docs": 2,
+      "share": 8,
+      "pos": 1,
+      "neu": 0,
+      "neg": 1
+    },
+    {
+      "channel": "hn",
+      "label": "Hacker News",
+      "docs": 6,
+      "share": 24,
+      "pos": 4,
+      "neu": 0,
+      "neg": 2
+    },
+    {
+      "channel": "lemmy",
+      "label": "Lemmy",
+      "docs": 4,
+      "share": 16,
+      "pos": 4,
+      "neu": 0,
+      "neg": 0
+    },
+    {
+      "channel": "discourse",
+      "label": "Discourse 포럼",
+      "docs": 3,
+      "share": 12,
+      "pos": 3,
+      "neu": 0,
+      "neg": 0
+    }
+  ],
+  "timestamps": [
+    {
+      "videoId": "VrnHBPgLY-M",
+      "channelName": "제인킴",
+      "sec": 614,
+      "label": "단점 구간",
+      "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M&t=614s"
+    },
+    {
+      "videoId": "VrnHBPgLY-M",
+      "channelName": "제인킴",
+      "sec": 740,
+      "label": "단점 구간",
+      "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M&t=740s"
+    },
+    {
+      "videoId": "VrnHBPgLY-M",
+      "channelName": "제인킴",
+      "sec": 804,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M&t=804s"
+    },
+    {
+      "videoId": "9yD8H80LKHM",
+      "channelName": "그레이 스튜디오",
+      "sec": 506,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=9yD8H80LKHM&t=506s"
+    },
+    {
+      "videoId": "VrnHBPgLY-M",
+      "channelName": "제인킴",
+      "sec": 156,
+      "label": "조작성 구간",
+      "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M&t=156s"
+    },
+    {
+      "videoId": "9yD8H80LKHM",
+      "channelName": "그레이 스튜디오",
+      "sec": 170,
+      "label": "조작성 구간",
+      "url": "https://www.youtube.com/watch?v=9yD8H80LKHM&t=170s"
+    },
+    {
+      "videoId": "9yD8H80LKHM",
+      "channelName": "그레이 스튜디오",
+      "sec": 368,
+      "label": "화질 구간",
+      "url": "https://www.youtube.com/watch?v=9yD8H80LKHM&t=368s"
+    }
+  ],
+  "testimonies": [
+    {
+      "id": "t1",
+      "axis": "portability",
+      "axisLabel": "휴대성",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "바지 주머니"
+      ],
+      "text": "해외 포럼 실사용 글 6건에서는 휴대성 중에서도 바지 주머니 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 6,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=43412809",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=33694263",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=23403022",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "axis": "image",
+      "axisLabel": "화질",
+      "polarity": 1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "장기 실사용",
+        "색감"
+      ],
+      "text": "국내 블로그 실사용 글 2건에서는 색감을 화질의 장점으로 꼽았다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/mo2se/224065280885",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/growo/224511117387",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "axis": "handling",
+      "axisLabel": "조작성",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내",
+        "뷰파인더"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 뷰파인더 쪽에서 반응 지연이 반복해서 신경 쓰였다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M&t=201s",
+          "label": "YouTube · 제인킴"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "axis": "handling",
+      "axisLabel": "조작성",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내",
+        "3년 사용",
+        "그립"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 3년 정도 쓰고 나니 그립 쪽에서 아쉬움이 커졌다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M",
+          "label": "YouTube · 제인킴"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "axis": "image",
+      "axisLabel": "화질",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "고감도 노이즈"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 고감도 노이즈의 잡음을 가장 아쉬운 점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/swallo_w/224443101461",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "axis": "portability",
+      "axisLabel": "휴대성",
+      "polarity": 1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내"
+      ],
+      "text": "국내 블로그 실사용 글 2건에서는 휴대성 부분이 가장 만족스러웠다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/dolldolle/224388703683",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/wonbinphoto/224402559575",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "axis": "af",
+      "axisLabel": "AF·반응속도",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 반응 지연이 분명히 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/bom8258/224398991740",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "axis": "af",
+      "axisLabel": "AF·반응속도",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 반응 지연이 분명히 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M&t=184s",
+          "label": "YouTube · 제인킴"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": 1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "외관 마감"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 외관 마감을 내구성·AS의 장점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/lawyerkds/224451232079",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "axis": "handling",
+      "axisLabel": "조작성",
+      "polarity": 1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "장기 실사용",
+        "다이얼"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 다이얼 쪽의 편안함이 기대 이상이었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/junwoojake/223892136511",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "axis": "image",
+      "axisLabel": "화질",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "해외 전문 포럼 글 2건에서는 화질에 대한 만족을 분명히 드러냈다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://discuss.pixls.us/t/fujifilm-x100vi-support/42256/1",
+          "label": "discuss.pixls.us"
+        },
+        {
+          "url": "https://discuss.pixls.us/t/spectral-film-simulations-from-scratch/48209/810",
+          "label": "discuss.pixls.us"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "axis": "portability",
+      "axisLabel": "휴대성",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 휴대성에 대한 만족을 분명히 드러냈다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=VrnHBPgLY-M&t=682s",
+          "label": "YouTube · 제인킴"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "axis": "image",
+      "axisLabel": "화질",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "색감"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 색감 쪽의 선명함이 기대 이상이었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/188049",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "axis": "image",
+      "axisLabel": "화질",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "색감"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 색감의 풍부한 표현력을 장점으로 꼽았다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/182363",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "channel": "naver",
+      "ok": true,
+      "ms": 2,
+      "docs": 24
+    },
+    {
+      "channel": "youtube",
+      "ok": true,
+      "ms": 795,
+      "docs": 8
+    },
+    {
+      "channel": "hn",
+      "ok": true,
+      "ms": 1,
+      "docs": 20
+    },
+    {
+      "channel": "lemmy",
+      "ok": true,
+      "ms": 1,
+      "docs": 7
+    },
+    {
+      "channel": "discourse",
+      "ok": true,
+      "ms": 1,
+      "docs": 6
+    }
+  ]
+}

@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "slug": "logitech-mx-master-3s",
+  "device": {
+    "canonicalNameKo": "로지텍 MX Master 3S",
+    "canonicalNameEn": "Logitech MX Master 3S",
+    "queryKo": "로지텍 MX Master 3S",
+    "queryEn": "Logitech MX Master 3S",
+    "slug": "logitech-mx-master-3s",
+    "domain": "peripherals",
+    "matchGroups": [
+      [
+        "mxmaster3s",
+        "mx마스터3s"
+      ]
+    ],
+    "fromCatalog": true
+  },
+  "axes": [
+    {
+      "key": "feel",
+      "label": "타건·클릭감"
+    },
+    {
+      "key": "ergonomics",
+      "label": "인체공학"
+    },
+    {
+      "key": "connectivity",
+      "label": "연결성"
+    },
+    {
+      "key": "software",
+      "label": "소프트웨어"
+    },
+    {
+      "key": "build",
+      "label": "빌드품질"
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS"
+    }
+  ],
+  "harvestedAt": "2026-12-15T03:40:44.568Z",
+  "durationMs": 865,
+  "counts": {
+    "videos": 5,
+    "textDocs": 29,
+    "totalMentions": 85,
+    "byChannel": {
+      "naver": 23,
+      "youtube": 16,
+      "hn": 29,
+      "lemmy": 22,
+      "discourse": 10
+    }
+  },
+  "axisScores": [
+    {
+      "key": "feel",
+      "label": "타건·클릭감",
+      "videoScore": 58,
+      "textScore": 61,
+      "delta": -3,
+      "videoN": 6,
+      "textN": 28
+    },
+    {
+      "key": "ergonomics",
+      "label": "인체공학",
+      "videoScore": 64,
+      "textScore": 62,
+      "delta": 2,
+      "videoN": 4,
+      "textN": 11
+    },
+    {
+      "key": "connectivity",
+      "label": "연결성",
+      "videoScore": 54,
+      "textScore": 42,
+      "delta": 12,
+      "videoN": 4,
+      "textN": 15
+    },
+    {
+      "key": "software",
+      "label": "소프트웨어",
+      "videoScore": 68,
+      "textScore": 63,
+      "delta": 5,
+      "videoN": 1,
+      "textN": 5
+    },
+    {
+      "key": "build",
+      "label": "빌드품질",
+      "videoScore": 62,
+      "textScore": 36,
+      "delta": 26,
+      "videoN": 0,
+      "textN": 3
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS",
+      "videoScore": 39,
+      "textScore": 23,
+      "delta": 16,
+      "videoN": 3,
+      "textN": 5
+    }
+  ],
+  "videoComposite": 56,
+  "textComposite": 53,
+  "compositeGapScore": 7,
+  "maxGapAxis": {
+    "key": "durability",
+    "label": "내구성·AS",
+    "videoScore": 39,
+    "textScore": 23,
+    "delta": 16,
+    "videoN": 3,
+    "textN": 5
+  },
+  "badges": [
+    "KR_PENALTY"
+  ],
+  "verdict": "영상 리뷰는 내구성·AS를 39점으로 보지만 실사용 글은 23점에 그쳐, 이 축에서 16pt 과대평가가 가장 커요.",
+  "regional": {
+    "krScore": 36,
+    "globalScore": 53,
+    "diff": -17,
+    "krN": 21,
+    "globalN": 64,
+    "cause": "국내가 타건·클릭감을 더 박하게 봐요",
+    "krComplaints": [
+      "벗겨짐",
+      "초기 불량",
+      "손목 각도",
+      "착용 압박"
+    ],
+    "globalComplaints": [
+      "반응 지연",
+      "스위치",
+      "블루투스 연결",
+      "클릭 버튼"
+    ]
+  },
+  "platforms": [
+    {
+      "channel": "naver",
+      "label": "네이버 블로그",
+      "docs": 10,
+      "share": 29.4,
+      "pos": 3,
+      "neu": 0,
+      "neg": 7
+    },
+    {
+      "channel": "youtube",
+      "label": "YouTube 리뷰",
+      "docs": 5,
+      "share": 14.7,
+      "pos": 1,
+      "neu": 2,
+      "neg": 2
+    },
+    {
+      "channel": "hn",
+      "label": "Hacker News",
+      "docs": 9,
+      "share": 26.5,
+      "pos": 3,
+      "neu": 1,
+      "neg": 5
+    },
+    {
+      "channel": "lemmy",
+      "label": "Lemmy",
+      "docs": 8,
+      "share": 23.5,
+      "pos": 6,
+      "neu": 1,
+      "neg": 1
+    },
+    {
+      "channel": "discourse",
+      "label": "Discourse 포럼",
+      "docs": 2,
+      "share": 5.9,
+      "pos": 1,
+      "neu": 0,
+      "neg": 1
+    }
+  ],
+  "timestamps": [
+    {
+      "videoId": "g3PUd30Pgjg",
+      "channelName": "Mario Duch",
+      "sec": 365,
+      "label": "단점 구간",
+      "url": "https://www.youtube.com/watch?v=g3PUd30Pgjg&t=365s"
+    },
+    {
+      "videoId": "g3PUd30Pgjg",
+      "channelName": "Mario Duch",
+      "sec": 481,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=g3PUd30Pgjg&t=481s"
+    },
+    {
+      "videoId": "g3PUd30Pgjg",
+      "channelName": "Mario Duch",
+      "sec": 39,
+      "label": "빌드품질 구간",
+      "url": "https://www.youtube.com/watch?v=g3PUd30Pgjg&t=39s"
+    },
+    {
+      "videoId": "g3PUd30Pgjg",
+      "channelName": "Mario Duch",
+      "sec": 48,
+      "label": "타건·클릭감 구간",
+      "url": "https://www.youtube.com/watch?v=g3PUd30Pgjg&t=48s"
+    },
+    {
+      "videoId": "g3PUd30Pgjg",
+      "channelName": "Mario Duch",
+      "sec": 393,
+      "label": "타건·클릭감 구간",
+      "url": "https://www.youtube.com/watch?v=g3PUd30Pgjg&t=393s"
+    },
+    {
+      "videoId": "aOF-eVibv70",
+      "channelName": "Cameron Dougherty Tech",
+      "sec": 18,
+      "label": "빌드품질 구간",
+      "url": "https://www.youtube.com/watch?v=aOF-eVibv70&t=18s"
+    },
+    {
+      "videoId": "aOF-eVibv70",
+      "channelName": "Cameron Dougherty Tech",
+      "sec": 465,
+      "label": "연결성 구간",
+      "url": "https://www.youtube.com/watch?v=aOF-eVibv70&t=465s"
+    }
+  ],
+  "testimonies": [
+    {
+      "id": "t1",
+      "axis": "feel",
+      "axisLabel": "타건·클릭감",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "클릭 버튼"
+      ],
+      "text": "해외 포럼 실사용 글 6건에서는 클릭 버튼 쪽의 빠른 속도가 기대 이상이었다고 했어요.",
+      "mentionCount": 6,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=47362639",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://ibbit.at/post/102589",
+          "label": "ibbit.at"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/182791",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "axis": "connectivity",
+      "axisLabel": "연결성",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "블루투스 연결"
+      ],
+      "text": "해외 포럼 실사용 글 5건에서는 블루투스 연결의 반응 지연을 가장 아쉬운 점으로 꼽았다고 했어요.",
+      "mentionCount": 5,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=35691285",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=44342960",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=42465525",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "axis": "feel",
+      "axisLabel": "타건·클릭감",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "장기 실사용",
+        "스위치"
+      ],
+      "text": "해외 포럼 실사용 글 3건에서는 스위치 쪽의 정숙성이 기대 이상이었다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/217080",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://ibbit.at/post/102589",
+          "label": "ibbit.at"
+        },
+        {
+          "url": "https://www.keebtalk.com/t/guide-to-mechanical-mice-the-best-friend-to-your-mechanical-keyboard/22867/1",
+          "label": "www.keebtalk.com"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "axis": "ergonomics",
+      "axisLabel": "인체공학",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "장기 실사용",
+        "엄지 휠"
+      ],
+      "text": "해외 포럼 실사용 글 3건에서는 인체공학 중에서도 엄지 휠 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/217080",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=41338344",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://ibbit.at/post/102589",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "axis": "connectivity",
+      "axisLabel": "연결성",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "블루투스 연결"
+      ],
+      "text": "레미 커뮤니티 글 2건에서는 블루투스 연결의 빠른 속도를 장점으로 꼽았다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://sh.itjust.works/post/48197956",
+          "label": "sh.itjust.works"
+        },
+        {
+          "url": "https://feddit.de/comment/4897085",
+          "label": "feddit.de"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "장기 실사용"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 내구성·AS 면에서 초기 불량이 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/love_asap/224251904008",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 벗겨짐이 내구성·AS 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=3kDj23l2GVI&t=225s",
+          "label": "YouTube · ITSub잇섭"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "axis": "ergonomics",
+      "axisLabel": "인체공학",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "손목 각도"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 인체공학 중에서도 손목 각도 쪽이 기대에 못 미쳤다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/182791",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "axis": "software",
+      "axisLabel": "소프트웨어",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "장기 실사용"
+      ],
+      "text": "해외 포럼 실사용 글 2건에서는 소프트웨어만큼은 흠잡을 데가 없었다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/217080",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=34175015",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "axis": "software",
+      "axisLabel": "소프트웨어",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "전용 앱"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 전용 앱 쪽에서 코팅 끈적임이 반복해서 신경 쓰였다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://ibbit.at/post/102589",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 무게 부담이 빌드품질 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://lemmy.world/comment/6797441",
+          "label": "lemmy.world"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 빌드품질 면에서 반응 지연이 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/182791",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "axis": "feel",
+      "axisLabel": "타건·클릭감",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "스위치"
+      ],
+      "text": "해외 포럼 실사용 글 2건에서는 타건·클릭감 중에서도 스위치 쪽이 기대에 못 미쳤다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=35323682",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://ibbit.at/post/102589",
+          "label": "ibbit.at"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "axis": "connectivity",
+      "axisLabel": "연결성",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "블루투스 연결"
+      ],
+      "text": "해커뉴스 사용자 글 2건에서는 블루투스 연결을 연결성의 가장 아쉬운 지점으로 꼽았다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=35691285",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=35323682",
+          "label": "news.ycombinator.com"
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "channel": "naver",
+      "ok": true,
+      "ms": 2,
+      "docs": 23
+    },
+    {
+      "channel": "youtube",
+      "ok": true,
+      "ms": 864,
+      "docs": 16
+    },
+    {
+      "channel": "hn",
+      "ok": true,
+      "ms": 0,
+      "docs": 29
+    },
+    {
+      "channel": "lemmy",
+      "ok": true,
+      "ms": 1,
+      "docs": 22
+    },
+    {
+      "channel": "discourse",
+      "ok": true,
+      "ms": 1,
+      "docs": 10
+    }
+  ]
+}

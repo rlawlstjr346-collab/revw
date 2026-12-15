@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "slug": "sony-wh-1000xm5",
+  "device": {
+    "canonicalNameKo": "소니 WH-1000XM5",
+    "canonicalNameEn": "Sony WH-1000XM5",
+    "queryKo": "소니 WH-1000XM5",
+    "queryEn": "Sony WH-1000XM5",
+    "slug": "sony-wh-1000xm5",
+    "domain": "audio",
+    "matchGroups": [
+      [
+        "1000xm5",
+        "xm5"
+      ]
+    ],
+    "fromCatalog": true
+  },
+  "axes": [
+    {
+      "key": "sound",
+      "label": "음질"
+    },
+    {
+      "key": "anc",
+      "label": "노이즈캔슬링"
+    },
+    {
+      "key": "comfort",
+      "label": "착용감"
+    },
+    {
+      "key": "battery",
+      "label": "배터리"
+    },
+    {
+      "key": "mic",
+      "label": "통화·마이크"
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS"
+    }
+  ],
+  "harvestedAt": "2026-12-15T03:39:58.316Z",
+  "durationMs": 853,
+  "counts": {
+    "videos": 6,
+    "textDocs": 37,
+    "totalMentions": 117,
+    "byChannel": {
+      "naver": 22,
+      "youtube": 16,
+      "hn": 21,
+      "lemmy": 30,
+      "discourse": 2
+    }
+  },
+  "axisScores": [
+    {
+      "key": "sound",
+      "label": "음질",
+      "videoScore": 39,
+      "textScore": 62,
+      "delta": -23,
+      "videoN": 9,
+      "textN": 24
+    },
+    {
+      "key": "anc",
+      "label": "노이즈캔슬링",
+      "videoScore": 62,
+      "textScore": 65,
+      "delta": -3,
+      "videoN": 9,
+      "textN": 27
+    },
+    {
+      "key": "comfort",
+      "label": "착용감",
+      "videoScore": 86,
+      "textScore": 52,
+      "delta": 34,
+      "videoN": 8,
+      "textN": 15
+    },
+    {
+      "key": "battery",
+      "label": "배터리",
+      "videoScore": 67,
+      "textScore": 60,
+      "delta": 7,
+      "videoN": 4,
+      "textN": 4
+    },
+    {
+      "key": "mic",
+      "label": "통화·마이크",
+      "videoScore": 67,
+      "textScore": 51,
+      "delta": 16,
+      "videoN": 3,
+      "textN": 7
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS",
+      "videoScore": 68,
+      "textScore": 22,
+      "delta": 46,
+      "videoN": 1,
+      "textN": 6
+    }
+  ],
+  "videoComposite": 63,
+  "textComposite": 57,
+  "compositeGapScore": 19,
+  "maxGapAxis": {
+    "key": "durability",
+    "label": "내구성·AS",
+    "videoScore": 68,
+    "textScore": 22,
+    "delta": 46,
+    "videoN": 1,
+    "textN": 6
+  },
+  "badges": [
+    "HYPE_GAP",
+    "KR_PENALTY"
+  ],
+  "verdict": "영상 리뷰는 내구성·AS를 68점으로 보지만 실사용 글은 22점에 그쳐, 이 축에서 46pt 과대평가가 가장 커요.",
+  "regional": {
+    "krScore": 30,
+    "globalScore": 67,
+    "diff": -37,
+    "krN": 24,
+    "globalN": 93,
+    "cause": "국내가 음질을 더 박하게 봐요",
+    "krComplaints": [
+      "잡음",
+      "수리·교환 경험",
+      "짧은 사용시간",
+      "정수리 압박"
+    ],
+    "globalComplaints": [
+      "고장",
+      "반응 지연",
+      "무게 부담",
+      "가격 부담"
+    ]
+  },
+  "platforms": [
+    {
+      "channel": "naver",
+      "label": "네이버 블로그",
+      "docs": 12,
+      "share": 27.9,
+      "pos": 1,
+      "neu": 1,
+      "neg": 10
+    },
+    {
+      "channel": "youtube",
+      "label": "YouTube 리뷰",
+      "docs": 6,
+      "share": 14,
+      "pos": 2,
+      "neu": 1,
+      "neg": 3
+    },
+    {
+      "channel": "hn",
+      "label": "Hacker News",
+      "docs": 10,
+      "share": 23.3,
+      "pos": 3,
+      "neu": 1,
+      "neg": 6
+    },
+    {
+      "channel": "lemmy",
+      "label": "Lemmy",
+      "docs": 13,
+      "share": 30.2,
+      "pos": 4,
+      "neu": 2,
+      "neg": 7
+    },
+    {
+      "channel": "discourse",
+      "label": "Discourse 포럼",
+      "docs": 2,
+      "share": 4.7,
+      "pos": 2,
+      "neu": 0,
+      "neg": 0
+    }
+  ],
+  "timestamps": [
+    {
+      "videoId": "HkcPNf319co",
+      "channelName": "에이트 ATE",
+      "sec": 370,
+      "label": "단점 구간",
+      "url": "https://www.youtube.com/watch?v=HkcPNf319co&t=370s"
+    },
+    {
+      "videoId": "vRc_6PgmM8M",
+      "channelName": "SoundGuys",
+      "sec": 315,
+      "label": "단점 구간",
+      "url": "https://www.youtube.com/watch?v=vRc_6PgmM8M&t=315s"
+    },
+    {
+      "videoId": "B2Plw3YuTHI",
+      "channelName": "ITSub잇섭",
+      "sec": 670,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=B2Plw3YuTHI&t=670s"
+    },
+    {
+      "videoId": "zge2md1y90A",
+      "channelName": "현생 hyun’s life",
+      "sec": 484,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=zge2md1y90A&t=484s"
+    },
+    {
+      "videoId": "zolOnpuOHaA",
+      "channelName": "ShortCircuit",
+      "sec": 772,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=zolOnpuOHaA&t=772s"
+    },
+    {
+      "videoId": "B2Plw3YuTHI",
+      "channelName": "ITSub잇섭",
+      "sec": 281,
+      "label": "착용감 구간",
+      "url": "https://www.youtube.com/watch?v=B2Plw3YuTHI&t=281s"
+    },
+    {
+      "videoId": "B2Plw3YuTHI",
+      "channelName": "ITSub잇섭",
+      "sec": 383,
+      "label": "음질 구간",
+      "url": "https://www.youtube.com/watch?v=B2Plw3YuTHI&t=383s"
+    },
+    {
+      "videoId": "B2Plw3YuTHI",
+      "channelName": "ITSub잇섭",
+      "sec": 470,
+      "label": "노이즈캔슬링 구간",
+      "url": "https://www.youtube.com/watch?v=B2Plw3YuTHI&t=470s"
+    },
+    {
+      "videoId": "B2Plw3YuTHI",
+      "channelName": "ITSub잇섭",
+      "sec": 566,
+      "label": "통화·마이크 구간",
+      "url": "https://www.youtube.com/watch?v=B2Plw3YuTHI&t=566s"
+    },
+    {
+      "videoId": "zge2md1y90A",
+      "channelName": "현생 hyun’s life",
+      "sec": 161,
+      "label": "노이즈캔슬링 구간",
+      "url": "https://www.youtube.com/watch?v=zge2md1y90A&t=161s"
+    }
+  ],
+  "testimonies": [
+    {
+      "id": "t1",
+      "axis": "anc",
+      "axisLabel": "노이즈캔슬링",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "해외 포럼 실사용 글 5건에서는 노이즈캔슬링만큼은 흠잡을 데가 없었다고 했어요.",
+      "mentionCount": 5,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=46650482",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=37048192",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/226668",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "axis": "sound",
+      "axisLabel": "음질",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "코덱"
+      ],
+      "text": "해외 포럼 실사용 글 4건에서는 음질 중에서도 코덱 쪽이 특히 마음에 들었다고 했어요.",
+      "mentionCount": 4,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/152136",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://lemmy.world/post/2135034",
+          "label": "lemmy.world"
+        },
+        {
+          "url": "https://www.elektronauts.com/t/headphone-recommendations/14462/252",
+          "label": "www.elektronauts.com"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "axis": "comfort",
+      "axisLabel": "착용감",
+      "polarity": 1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "장기 실사용"
+      ],
+      "text": "해외 포럼 실사용 글 3건에서는 정숙성이 착용감 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/182878",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=37048192",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/152136",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "axis": "anc",
+      "axisLabel": "노이즈캔슬링",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "6개월 사용",
+        "장기 실사용"
+      ],
+      "text": "국내 블로그 실사용 글 3건에서는 6개월 정도 사용한 뒤 노이즈캔슬링에 대한 아쉬움이 커졌다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/bom2neyo/224469392020",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/3minsummary/224404180430",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/beatus220/224511621135",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "axis": "sound",
+      "axisLabel": "음질",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "2년 사용",
+        "장기 실사용"
+      ],
+      "text": "국내 블로그 실사용 글 3건에서는 2년 정도 사용한 뒤 음질에 대한 아쉬움이 커졌다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/conan72/224393147373",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/3minsummary/224404180430",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/aidencho365/224414559104",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "axis": "comfort",
+      "axisLabel": "착용감",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "장기 실사용"
+      ],
+      "text": "해외 포럼 실사용 글 3건에서는 착용감 면에서 무게 부담이 거슬렸다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/182878",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=47402434",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/152136",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외",
+        "장기 실사용",
+        "힌지"
+      ],
+      "text": "해외 포럼 실사용 글 2건에서는 힌지의 고장을 가장 아쉬운 점으로 꼽았다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=45912037",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://discuss.tchncs.de/comment/24359741",
+          "label": "discuss.tchncs.de"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "axis": "durability",
+      "axisLabel": "내구성·AS",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "3년 사용",
+        "장기 실사용",
+        "접이식 구조"
+      ],
+      "text": "국내 블로그 실사용 글 2건에서는 3년 정도 쓰고 나니 접이식 구조 쪽에서 아쉬움이 커졌다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/hamdadak/224493401840",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/todayyyun/224470818028",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "axis": "mic",
+      "axisLabel": "통화·마이크",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "해외 포럼 실사용 글 3건에서는 통화·마이크에 대한 아쉬움을 분명히 짚었다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=42035242",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=35940228",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://lemmy.nz/comment/2290408",
+          "label": "lemmy.nz"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "해외 포럼 실사용 글 2건에서는 배터리만큼은 기대보다 부족했다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://news.ycombinator.com/item?id=37776207",
+          "label": "news.ycombinator.com"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/152136",
+          "label": "rss.ponder.cat"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "axis": "battery",
+      "axisLabel": "배터리",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 배터리에서 빠른 속도를 분명한 장점으로 느꼈다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=6CsJZxfZsL0&t=393s",
+          "label": "YouTube · Marques Brownlee"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "axis": "mic",
+      "axisLabel": "통화·마이크",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 1건에서는 연결 끊김이 통화·마이크 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://lemmy.nz/comment/2290408",
+          "label": "lemmy.nz"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "axis": "comfort",
+      "axisLabel": "착용감",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 편안함이 착용감 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=6CsJZxfZsL0&t=587s",
+          "label": "YouTube · Marques Brownlee"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "axis": "anc",
+      "axisLabel": "노이즈캔슬링",
+      "polarity": -1,
+      "medium": "text",
+      "region": "global",
+      "context": [
+        "실사용 글",
+        "해외"
+      ],
+      "text": "레미 커뮤니티 글 3건에서는 반응 지연이 노이즈캔슬링 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://rss.ponder.cat/post/181456",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://rss.ponder.cat/post/168561",
+          "label": "rss.ponder.cat"
+        },
+        {
+          "url": "https://lemmy.world/comment/4948005",
+          "label": "lemmy.world"
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "channel": "naver",
+      "ok": true,
+      "ms": 24,
+      "docs": 22
+    },
+    {
+      "channel": "youtube",
+      "ok": true,
+      "ms": 852,
+      "docs": 16
+    },
+    {
+      "channel": "hn",
+      "ok": true,
+      "ms": 2,
+      "docs": 21
+    },
+    {
+      "channel": "lemmy",
+      "ok": true,
+      "ms": 2,
+      "docs": 30
+    },
+    {
+      "channel": "discourse",
+      "ok": true,
+      "ms": 2,
+      "docs": 2
+    }
+  ]
+}

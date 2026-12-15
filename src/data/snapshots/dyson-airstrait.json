@@ -1,0 +1,551 @@
+{
+  "schemaVersion": 1,
+  "slug": "dyson-airstrait",
+  "device": {
+    "canonicalNameKo": "다이슨 에어스트레이트",
+    "canonicalNameEn": "Dyson Airstrait",
+    "queryKo": "다이슨 에어스트레이트",
+    "queryEn": "Dyson Airstrait",
+    "slug": "dyson-airstrait",
+    "domain": "general_gear",
+    "matchGroups": [
+      [
+        "airstrait",
+        "에어스트레이트"
+      ]
+    ],
+    "fromCatalog": true
+  },
+  "axes": [
+    {
+      "key": "performance",
+      "label": "성능·효과"
+    },
+    {
+      "key": "usability",
+      "label": "사용 편의"
+    },
+    {
+      "key": "noise",
+      "label": "소음"
+    },
+    {
+      "key": "value",
+      "label": "가격 가치"
+    },
+    {
+      "key": "build",
+      "label": "빌드품질"
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS"
+    }
+  ],
+  "harvestedAt": "2026-12-15T03:39:09.652Z",
+  "durationMs": 4808,
+  "counts": {
+    "videos": 5,
+    "textDocs": 5,
+    "totalMentions": 22,
+    "byChannel": {
+      "naver": 21,
+      "youtube": 16
+    }
+  },
+  "axisScores": [
+    {
+      "key": "performance",
+      "label": "성능·효과",
+      "videoScore": 53,
+      "textScore": 68,
+      "delta": -15,
+      "videoN": 5,
+      "textN": 1
+    },
+    {
+      "key": "usability",
+      "label": "사용 편의",
+      "videoScore": 57,
+      "textScore": 47,
+      "delta": 10,
+      "videoN": 2,
+      "textN": 1
+    },
+    {
+      "key": "noise",
+      "label": "소음",
+      "videoScore": 44,
+      "textScore": 62,
+      "delta": -18,
+      "videoN": 2,
+      "textN": 0
+    },
+    {
+      "key": "value",
+      "label": "가격 가치",
+      "videoScore": 79,
+      "textScore": 44,
+      "delta": 35,
+      "videoN": 4,
+      "textN": 2
+    },
+    {
+      "key": "build",
+      "label": "빌드품질",
+      "videoScore": 64,
+      "textScore": 41,
+      "delta": 23,
+      "videoN": 3,
+      "textN": 2
+    },
+    {
+      "key": "durability",
+      "label": "내구성·AS",
+      "videoScore": 62,
+      "textScore": 62,
+      "delta": 0,
+      "videoN": 0,
+      "textN": 0
+    }
+  ],
+  "videoComposite": 61,
+  "textComposite": 48,
+  "compositeGapScore": 22,
+  "maxGapAxis": {
+    "key": "value",
+    "label": "가격 가치",
+    "videoScore": 79,
+    "textScore": 44,
+    "delta": 35,
+    "videoN": 4,
+    "textN": 2
+  },
+  "badges": [
+    "HYPE_GAP",
+    "KR_PENALTY"
+  ],
+  "verdict": "영상 리뷰는 가격 가치를 79점으로 보지만 실사용 글은 44점에 그쳐, 이 축에서 35pt 과대평가가 가장 커요.",
+  "regional": {
+    "krScore": 29,
+    "globalScore": 79,
+    "diff": -50,
+    "krN": 12,
+    "globalN": 10,
+    "cause": "국내가 가격 가치를 더 박하게 봐요",
+    "krComplaints": [
+      "발열",
+      "무게",
+      "짧은 사용시간",
+      "조작 버튼"
+    ],
+    "globalComplaints": [
+      "무게 부담",
+      "소음",
+      "무게"
+    ]
+  },
+  "platforms": [
+    {
+      "channel": "naver",
+      "label": "네이버 블로그",
+      "docs": 5,
+      "share": 50,
+      "pos": 1,
+      "neu": 0,
+      "neg": 4
+    },
+    {
+      "channel": "youtube",
+      "label": "YouTube 리뷰",
+      "docs": 5,
+      "share": 50,
+      "pos": 3,
+      "neu": 0,
+      "neg": 2
+    }
+  ],
+  "timestamps": [
+    {
+      "videoId": "MEXZnOSJcsM",
+      "channelName": "Chlöe Swift Stylist",
+      "sec": 761,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=761s"
+    },
+    {
+      "videoId": "MEXZnOSJcsM",
+      "channelName": "Chlöe Swift Stylist",
+      "sec": 1163,
+      "label": "총평 구간",
+      "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=1163s"
+    },
+    {
+      "videoId": "MEXZnOSJcsM",
+      "channelName": "Chlöe Swift Stylist",
+      "sec": 789,
+      "label": "성능·효과 구간",
+      "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=789s"
+    },
+    {
+      "videoId": "MEXZnOSJcsM",
+      "channelName": "Chlöe Swift Stylist",
+      "sec": 878,
+      "label": "성능·효과 구간",
+      "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=878s"
+    },
+    {
+      "videoId": "MEXZnOSJcsM",
+      "channelName": "Chlöe Swift Stylist",
+      "sec": 914,
+      "label": "성능·효과 구간",
+      "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=914s"
+    },
+    {
+      "videoId": "MEXZnOSJcsM",
+      "channelName": "Chlöe Swift Stylist",
+      "sec": 951,
+      "label": "성능·효과 구간",
+      "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=951s"
+    },
+    {
+      "videoId": "MEXZnOSJcsM",
+      "channelName": "Chlöe Swift Stylist",
+      "sec": 1104,
+      "label": "성능·효과 구간",
+      "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=1104s"
+    }
+  ],
+  "testimonies": [
+    {
+      "id": "t1",
+      "axis": "value",
+      "axisLabel": "가격 가치",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 3편에서는 가격 가치만큼은 흠잡을 데가 없었다고 했어요.",
+      "mentionCount": 3,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM",
+          "label": "YouTube · Chlöe Swift Stylist"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=fZwnv4AGVuM",
+          "label": "YouTube · Tina Yong"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=hsW-pMDWiXk",
+          "label": "YouTube · TechNicola"
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "장기 실사용",
+        "무게"
+      ],
+      "text": "국내 블로그 실사용 글 2건에서는 무게를 빌드품질의 가장 아쉬운 지점으로 꼽았다고 했어요.",
+      "mentionCount": 2,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/eunji9501/224434925715",
+          "label": "blog.naver.com"
+        },
+        {
+          "url": "https://blog.naver.com/skyedoo/224512624830",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "axis": "performance",
+      "axisLabel": "성능·효과",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 발열이 성능·효과 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=rPtG1YAdzZQ&t=390s",
+          "label": "YouTube · 얀짠단짠 YZDZ"
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외",
+        "무게"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 무게 쪽의 편안함이 기대 이상이었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=110s",
+          "label": "YouTube · Chlöe Swift Stylist"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "axis": "usability",
+      "axisLabel": "사용 편의",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 짧은 사용시간이 분명히 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=rPtG1YAdzZQ&t=587s",
+          "label": "YouTube · 얀짠단짠 YZDZ"
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "axis": "usability",
+      "axisLabel": "사용 편의",
+      "polarity": 1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 편안함이 사용 편의 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=rPtG1YAdzZQ&t=578s",
+          "label": "YouTube · 얀짠단짠 YZDZ"
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "axis": "noise",
+      "axisLabel": "소음",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 소음이 분명히 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=Xz7AAMNNELY",
+          "label": "YouTube · THANKYUREE 땡큐리"
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "axis": "noise",
+      "axisLabel": "소음",
+      "polarity": -1,
+      "medium": "video",
+      "region": "kr",
+      "context": [
+        "영상 리뷰",
+        "국내"
+      ],
+      "text": "국내 유튜브 리뷰 1편에서는 소음이 분명히 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=rPtG1YAdzZQ&t=272s",
+          "label": "YouTube · 얀짠단짠 YZDZ"
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "axis": "performance",
+      "axisLabel": "성능·효과",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 빠른 속도가 성능·효과 평가를 끌어올렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=912s",
+          "label": "YouTube · Chlöe Swift Stylist"
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "axis": "value",
+      "axisLabel": "가격 가치",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 가격 부담이 분명히 거슬렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/yhr2019622/224265081224",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "axis": "build",
+      "axisLabel": "빌드품질",
+      "polarity": -1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외",
+        "무게"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 무게 부담이 빌드품질 평가를 끌어내렸다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=303s",
+          "label": "YouTube · Chlöe Swift Stylist"
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "axis": "usability",
+      "axisLabel": "사용 편의",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내",
+        "장기 실사용",
+        "조작 버튼"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 사용 편의 중에서도 조작 버튼 쪽이 기대에 못 미쳤다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/maro_hi/224450263656",
+          "label": "blog.naver.com"
+        }
+      ]
+    },
+    {
+      "id": "t13",
+      "axis": "performance",
+      "axisLabel": "성능·효과",
+      "polarity": 1,
+      "medium": "video",
+      "region": "global",
+      "context": [
+        "영상 리뷰",
+        "해외"
+      ],
+      "text": "해외 유튜브 리뷰 1편에서는 성능·효과에 대한 만족을 분명히 드러냈다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://www.youtube.com/watch?v=MEXZnOSJcsM&t=862s",
+          "label": "YouTube · Chlöe Swift Stylist"
+        }
+      ]
+    },
+    {
+      "id": "t14",
+      "axis": "value",
+      "axisLabel": "가격 가치",
+      "polarity": -1,
+      "medium": "text",
+      "region": "kr",
+      "context": [
+        "실사용 글",
+        "국내"
+      ],
+      "text": "국내 블로그 실사용 글 1건에서는 가격 가치에 대한 아쉬움을 분명히 짚었다고 했어요.",
+      "mentionCount": 1,
+      "sources": [
+        {
+          "url": "https://blog.naver.com/skyedoo/224512624830",
+          "label": "blog.naver.com"
+        }
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "channel": "naver",
+      "ok": true,
+      "ms": 19,
+      "docs": 21
+    },
+    {
+      "channel": "youtube",
+      "ok": true,
+      "ms": 4807,
+      "docs": 16
+    },
+    {
+      "channel": "hn",
+      "ok": true,
+      "ms": 1,
+      "docs": 0
+    },
+    {
+      "channel": "lemmy",
+      "ok": true,
+      "ms": 1,
+      "docs": 0
+    },
+    {
+      "channel": "discourse",
+      "ok": true,
+      "ms": 1,
+      "docs": 0
+    }
+  ]
+}
